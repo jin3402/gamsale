@@ -50,7 +50,6 @@ describe('resolveStoreUrl', () => {
 
   it('현재 스냅샷의 모든 콘솔 딜 링크는 그대로 유지된다', () => {
     const all = [
-      ...consoleDealSnapshot.nintendo,
       ...consoleDealSnapshot.playstation,
       ...consoleDealSnapshot.xbox,
     ]

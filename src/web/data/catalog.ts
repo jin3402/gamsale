@@ -1,7 +1,6 @@
 import { fetchMoreSteamDeals, fetchPopularSteamDeals } from '../../features/game-deals/api/steamClient'
 import { CHEAPSHARK_PAGES } from '../../features/game-deals/api/config'
 import { fetchMoreEpicDeals, fetchPopularEpicDeals } from '../../features/game-deals/api/epicClient'
-import { fetchNintendoDeals } from '../../features/game-deals/api/nintendoClient'
 import { fetchPlayStationDeals } from '../../features/game-deals/api/playstationClient'
 import { fetchXboxDeals } from '../../features/game-deals/api/xboxClient'
 import type { GameDeal } from '../../features/game-deals/types'
@@ -18,7 +17,7 @@ function fromCheapShark(raw: CheapSharkDealExtended[], usdKrwRate: number) {
   return raw.map((deal) => toWebDeal(deal, usdKrwRate)).filter((deal): deal is WebDeal => deal !== null)
 }
 
-/** 닌텐도 스토어 HTML에서 긁어온 제목에 남은 &#039; 같은 엔티티를 글자로 바꿔요. */
+/** 스냅샷 제목에 HTML 엔티티(&#039; 등)가 남아 있으면 글자로 바꿔요. */
 function decodeEntities(title: string) {
   return title
     .replace(/&#0?39;/g, "'")
@@ -38,7 +37,7 @@ function fromSnapshot(deals: GameDeal[]): WebDeal[] {
 /**
  * 플랫폼별 할인 목록. 미니앱과 같은 데이터 로직을 그대로 써요.
  * - Steam·Epic: CheapShark 실시간
- * - PlayStation·Xbox·Switch: 빌드할 때 만든 스냅샷 (스토어 API가 브라우저 CORS를 막아요)
+ * - PlayStation·Xbox: 빌드할 때 만든 스냅샷 (스토어 API가 브라우저 CORS를 막아요)
  */
 export async function loadPlatformDeals(key: PlatformKey, usdKrwRate: number): Promise<WebDeal[]> {
   switch (key) {
@@ -50,8 +49,6 @@ export async function loadPlatformDeals(key: PlatformKey, usdKrwRate: number): P
       return fromSnapshot(await fetchPlayStationDeals(usdKrwRate))
     case 'xbox':
       return fromSnapshot(await fetchXboxDeals(usdKrwRate))
-    case 'switch':
-      return fromSnapshot(await fetchNintendoDeals())
   }
 }
 

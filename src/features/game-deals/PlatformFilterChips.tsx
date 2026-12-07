@@ -3,14 +3,13 @@ import type { Platform } from './types'
 
 export type PlatformFilterValue = '전체' | Platform
 
-/** 가로 슬라이드로 모두 노출 — 순서: 스팀 → 에픽 → 엑스박스 → 플스 → 닌텐도 */
+/** 가로 슬라이드로 모두 노출 — 순서: 스팀 → 에픽 → 엑스박스 → 플스 */
 const PLATFORM_OPTIONS: PlatformFilterValue[] = [
   '전체',
   'Steam',
   'Epic Games',
   'Xbox',
   'PlayStation',
-  'Nintendo Switch',
 ]
 
 const PLATFORM_LABELS: Record<PlatformFilterValue, string> = {
@@ -19,7 +18,6 @@ const PLATFORM_LABELS: Record<PlatformFilterValue, string> = {
   'Epic Games': 'Epic',
   Xbox: 'Xbox',
   PlayStation: 'PlayStation',
-  'Nintendo Switch': 'Nintendo',
 }
 
 interface PlatformFilterChipsProps {

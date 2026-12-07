@@ -4,15 +4,15 @@ import type { GameDeal } from '../types'
 
 const STORAGE_KEY = 'game-deal-alert:wishlist:v1'
 
-const nintendoDeal: GameDeal = {
-  id: 'switch-70010000127282',
-  title: 'Judy&#039;s Adventure DX',
-  platform: 'Nintendo Switch',
+const baseDeal: GameDeal = {
+  id: 'ps-1',
+  title: 'Astro Bot',
+  platform: 'PlayStation',
   thumbnailUrl: '',
-  originalPrice: 6700,
-  salePrice: 1340,
-  discountRate: 80,
-  dealUrl: 'https://store.nintendo.co.kr/70010000127282',
+  originalPrice: 79800,
+  salePrice: 55860,
+  discountRate: 30,
+  dealUrl: 'https://store.playstation.com/ko-kr/product/1',
 }
 
 afterEach(() => localStorage.clear())
@@ -20,7 +20,7 @@ afterEach(() => localStorage.clear())
 describe('wishlistStorage', () => {
   it('저장한 목록을 다시 불러온다', () => {
     const steamDeal: GameDeal = {
-      ...nintendoDeal,
+      ...baseDeal,
       id: 'steam-1',
       title: 'Hades',
       platform: 'Steam',
@@ -31,15 +31,22 @@ describe('wishlistStorage', () => {
     expect(loadWishlist()).toEqual([{ ...steamDeal, dealUrl: 'https://store.steampowered.com/app/1145360' }])
   })
 
-  it('예전에 저장된 닌텐도 제목의 HTML 엔티티를 풀어서 불러온다', () => {
-    saveWishlist([nintendoDeal])
-    expect(loadWishlist()[0].title).toBe("Judy's Adventure DX")
+  it('더 이상 다루지 않는 닌텐도 게임은 찜 목록에서 뺀다', () => {
+    const legacyNintendo = {
+      ...baseDeal,
+      id: 'switch-70010000127282',
+      title: 'Judy&#039;s Adventure DX',
+      platform: 'Nintendo Switch',
+      dealUrl: 'https://store.nintendo.co.kr/70010000127282',
+    }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify([legacyNintendo, baseDeal]))
+    expect(loadWishlist().map((deal) => deal.id)).toEqual(['ps-1'])
   })
 
   it('예전 CheapShark 리다이렉트 링크를 스토어 링크로 바꾼다', () => {
     saveWishlist([
       {
-        ...nintendoDeal,
+        ...baseDeal,
         id: 'epic-1',
         title: 'Control',
         platform: 'Epic Games',

@@ -1,11 +1,10 @@
 /**
- * 빌드 시 Nintendo / PlayStation / Xbox 할인 목록을 미리 받아
+ * 빌드 시 PlayStation / Xbox 할인 목록을 미리 받아
  * 토스 WebView(CORS 차단)에서도 보여줄 수 있게 저장해요.
  */
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { decodeHtmlEntities, isBlockedNintendoTitle } from '../src/features/game-deals/api/contentRules.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const outDir = join(__dirname, '../src/features/game-deals/api/snapshots')
@@ -14,11 +13,6 @@ const DEAL_LIMIT = 150
 
 const PS_CATEGORY_ID = '3f772501-f6f8-49b7-abac-874a88ca4897'
 const PS_HASH = '9845afc0dbaab4965f6563fffc703f588c8e76792000e8610843b8d3ee9c4c09'
-
-function parseWon(text) {
-  const value = Number(String(text).replace(/[^\d]/g, ''))
-  return Number.isFinite(value) ? value : 0
-}
 
 function discountPercent(original, sale) {
   if (original <= 0 || sale < 0 || sale >= original) return 0
@@ -30,71 +24,6 @@ function parseMoneyAmount(value) {
   if (typeof value !== 'string') return null
   const match = value.replace(/,/g, '').match(/([0-9]+(?:\.[0-9]+)?)/)
   return match ? Number(match[1]) : null
-}
-
-async function fetchNintendo() {
-  const paths = [
-    '/digital/sale',
-    '/digital/sale?p=2',
-    '/digital/sale?p=3',
-    '/digital/sale?p=4',
-    '/digital/sale?p=5',
-    '/digital/sale?p=6',
-    '/digital/sale?p=7',
-    '/digital/sale?p=8',
-    '/digital/sale?price=15000.00-0.00',
-    '/digital/best-sellers',
-  ]
-
-  const byId = new Map()
-
-  for (const path of paths) {
-    const response = await fetch(`https://store.nintendo.co.kr${path}`, {
-      headers: {
-        Accept: 'text/html',
-        'User-Agent':
-          'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1',
-      },
-    })
-    if (!response.ok) {
-      console.warn(`[snapshot] nintendo ${path} -> ${response.status}`)
-      continue
-    }
-    const html = await response.text()
-    const cards = html.match(/<li class="item product product-item"[\s\S]*?<\/li>/g) ?? []
-
-    for (const card of cards) {
-      const href = card.match(/href="(https:\/\/store\.nintendo\.co\.kr\/(7001\d{10}))"/)
-      const title = card.match(/product-item-link[^>]*>\s*([^<]+)/)
-      const special = card.match(/class="special-price"[\s\S]*?<span class="price">([^<]+)/)
-      const old = card.match(/class="old-price"[\s\S]*?<span class="price">([^<]+)/)
-      const img = card.match(/<img class="product-image-photo"[^>]*src="([^"]+)"/)
-      if (!href || !title || !special || !old) continue
-
-      const name = decodeHtmlEntities(title[1].trim())
-      if (isBlockedNintendoTitle(name)) continue
-
-      const originalPrice = parseWon(old[1])
-      const salePrice = parseWon(special[1])
-      const rate = discountPercent(originalPrice, salePrice)
-      if (rate < MIN_DISCOUNT || salePrice <= 0) continue
-
-      byId.set(href[2], {
-        id: `switch-${href[2]}`,
-        title: name,
-        platform: 'Nintendo Switch',
-        thumbnailUrl: img?.[1] ?? '',
-        originalPrice,
-        salePrice,
-        discountRate: rate,
-        dealUrl: href[1],
-      })
-    }
-  }
-
-  return [...byId.values()]
-    .sort((a, b) => b.discountRate - a.discountRate)
-    .slice(0, DEAL_LIMIT)
 }
 
 async function fetchPlayStation() {
@@ -330,11 +259,7 @@ async function main() {
   mkdirSync(outDir, { recursive: true })
   const previous = readPreviousSnapshot()
 
-  const [nintendoLive, playstationLive, xboxLive] = await Promise.all([
-    fetchNintendo().catch((error) => {
-      console.warn('[snapshot] nintendo failed', error)
-      return []
-    }),
+  const [playstationLive, xboxLive] = await Promise.all([
     fetchPlayStation().catch((error) => {
       console.warn('[snapshot] playstation failed', error)
       return []
@@ -345,15 +270,10 @@ async function main() {
     }),
   ])
 
-  const nintendo =
-    nintendoLive.length > 0 ? nintendoLive : (previous?.nintendo ?? [])
   const playstation =
     playstationLive.length > 0 ? playstationLive : (previous?.playstation ?? [])
   const xbox = xboxLive.length > 0 ? xboxLive : (previous?.xbox ?? [])
 
-  if (nintendoLive.length === 0 && previous?.nintendo?.length) {
-    console.warn('[snapshot] nintendo empty — kept previous snapshot')
-  }
   if (playstationLive.length === 0 && previous?.playstation?.length) {
     console.warn('[snapshot] playstation empty — kept previous snapshot')
   }
@@ -363,10 +283,9 @@ async function main() {
 
   // 모든 플랫폼이 이전 스냅샷을 그대로 썼다면 생성 시각도 그대로 둬요.
   // (새로 받은 데이터가 없는데 시각만 바뀌면 갱신된 것처럼 보여요)
-  const refreshed = nintendoLive.length > 0 || playstationLive.length > 0 || xboxLive.length > 0
+  const refreshed = playstationLive.length > 0 || xboxLive.length > 0
   const payload = {
     generatedAt: refreshed || !previous?.generatedAt ? new Date().toISOString() : previous.generatedAt,
-    nintendo,
     playstation,
     xbox,
   }
@@ -376,7 +295,6 @@ import type { GameDeal } from '../../types'
 
 export const consoleDealSnapshot: {
   generatedAt: string
-  nintendo: GameDeal[]
   playstation: GameDeal[]
   xbox: GameDeal[]
 } = ${JSON.stringify(payload, null, 2)}
@@ -384,10 +302,10 @@ export const consoleDealSnapshot: {
 
   writeFileSync(join(outDir, 'consoleDeals.ts'), ts)
   console.log(
-    `[snapshot] saved nintendo=${nintendo.length} playstation=${playstation.length} xbox=${xbox.length} -> snapshots/consoleDeals.ts`,
+    `[snapshot] saved playstation=${playstation.length} xbox=${xbox.length} -> snapshots/consoleDeals.ts`,
   )
 
-  if (nintendo.length === 0 && playstation.length === 0 && xbox.length === 0) {
+  if (playstation.length === 0 && xbox.length === 0) {
     console.warn('[snapshot] all empty — check network / store availability')
     process.exitCode = 1
   }

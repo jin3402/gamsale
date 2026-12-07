@@ -19,7 +19,6 @@
   --epic: #313131;
   --ps: #0070d1;
   --xbox: #107c10;
-  --switch: #e60012;
 
   color-scheme: light;
   font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', system-ui, sans-serif;
@@ -50,7 +49,6 @@
     --epic: #d6d6d6;
     --ps: #4ea3ff;
     --xbox: #4fc84f;
-    --switch: #ff5a5f;
     color-scheme: dark;
   }
 }
@@ -408,7 +406,6 @@ button {
 .platform-dot--epic { background: var(--epic); }
 .platform-dot--ps { background: var(--ps); }
 .platform-dot--xbox { background: var(--xbox); }
-.platform-dot--switch { background: var(--switch); }
 
 .filters__selects {
   display: flex;
@@ -586,7 +583,6 @@ button {
 .platform--epic { color: var(--epic); }
 .platform--ps { color: var(--ps); }
 .platform--xbox { color: var(--xbox); }
-.platform--switch { color: var(--switch); }
 
 .card__rating {
   font-size: 12px;

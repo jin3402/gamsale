@@ -18,7 +18,7 @@ export interface WebDeal extends GameDeal {
   releaseDate?: number
 }
 
-export type PlatformKey = 'steam' | 'epic' | 'ps' | 'xbox' | 'switch'
+export type PlatformKey = 'steam' | 'epic' | 'ps' | 'xbox'
 
 export interface PlatformInfo {
   key: PlatformKey
@@ -31,7 +31,6 @@ export const PLATFORMS: PlatformInfo[] = [
   { key: 'epic', platform: 'Epic Games', label: 'Epic' },
   { key: 'ps', platform: 'PlayStation', label: 'PlayStation' },
   { key: 'xbox', platform: 'Xbox', label: 'Xbox' },
-  { key: 'switch', platform: 'Nintendo Switch', label: 'Switch' },
 ]
 
 export function platformKeyOf(platform: Platform): PlatformKey {

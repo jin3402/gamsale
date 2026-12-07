@@ -1,6 +1,5 @@
-import { decodeHtmlEntities } from '../api/contentRules.js'
 import { resolveStoreUrl } from '../api/storeUrl'
-import type { GameDeal } from '../types'
+import type { GameDeal, Platform } from '../types'
 
 const STORAGE_KEY = 'game-deal-alert:wishlist:v1'
 
@@ -10,10 +9,9 @@ export function loadWishlist(): GameDeal[] {
     if (!raw) return []
     const parsed = JSON.parse(raw) as unknown
     if (!Array.isArray(parsed)) return []
-    return parsed.filter(isGameDeal).map((deal) => ({
+    // 닌텐도처럼 더 이상 다루지 않는 플랫폼에서 찜한 게임은 빼요.
+    return parsed.filter(isGameDeal).filter(isSupportedPlatform).map((deal) => ({
       ...deal,
-      // 엔티티가 풀리기 전에 찜한 닌텐도 게임도 제목이 제대로 보이게 해요.
-      title: deal.platform === 'Nintendo Switch' ? decodeHtmlEntities(deal.title) : deal.title,
       dealUrl: resolveStoreUrl(deal),
     }))
   } catch {
@@ -27,6 +25,17 @@ export function saveWishlist(deals: GameDeal[]) {
   } catch {
     // quota / private mode
   }
+}
+
+const SUPPORTED_PLATFORMS: ReadonlySet<string> = new Set<Platform>([
+  'Steam',
+  'Epic Games',
+  'PlayStation',
+  'Xbox',
+])
+
+function isSupportedPlatform(deal: GameDeal) {
+  return SUPPORTED_PLATFORMS.has(deal.platform)
 }
 
 function isGameDeal(value: unknown): value is GameDeal {

@@ -1,0 +1,44 @@
+# 매일 PlayStation·Xbox 할인 스냅샷을 새로 받아 main에 커밋해요.
+# main에 푸시되면 Vercel이 웹사이트를 다시 배포해서 콘솔 할인이 최신으로 바뀌어요.
+# (토스 미니앱은 .ait 번들에 스냅샷이 들어 있어서, 새로 빌드해 콘솔에 올려야 반영돼요.)
+name: Update console deal snapshots
+
+on:
+  schedule:
+    - cron: '0 21 * * *' # 매일 06:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-snapshots
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 스크립트는 Node 내장 모듈만 써서 npm install 없이 돌아요.
+      # 받아오기에 실패한 스토어는 이전 스냅샷을 그대로 둬요.
+      - name: Generate snapshot
+        run: node ./scripts/generate-deal-snapshots.mjs
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- src/features/game-deals/api/snapshots; then
+            echo "스냅샷 변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/features/game-deals/api/snapshots
+          git commit -m "chore: 콘솔 할인 스냅샷 자동 갱신 ($(TZ=Asia/Seoul date +%Y-%m-%d))"
+          git push
