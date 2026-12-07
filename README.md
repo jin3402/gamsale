@@ -1,6 +1,6 @@
 # 겜세일
 
-Steam·Epic·Xbox·PlayStation·Nintendo Switch 할인 게임을 한 목록으로 모아 보여주는 서비스입니다. 토스 앱인토스(Apps in Toss) 미니앱으로 먼저 출시했고, 토스 밖에서도 쓸 수 있도록 할인 게임 검색 웹사이트로 확장해 함께 운영하고 있습니다. 개인 프로젝트로 기획부터 배포까지 혼자 진행했습니다.
+Steam·Epic·Xbox·PlayStation 할인 게임을 한 목록으로 모아 보여주는 서비스입니다. 토스 앱인토스(Apps in Toss) 미니앱으로 먼저 출시했고, 토스 밖에서도 쓸 수 있도록 할인 게임 검색 웹사이트로 확장해 함께 운영하고 있습니다. 개인 프로젝트로 기획부터 배포까지 혼자 진행했습니다.
 
 - **웹사이트**: https://gamsale.vercel.app
 - **토스 미니앱**: 토스 앱 안에서만 열립니다 (`gamsale`, 버전 1.0.4, 앱인토스 SDK 3.6). 오가닉 누적 이용자 400명 이상 (2026.11 앱인토스 콘솔 기준, 출시 1개월 250명 이상)
@@ -19,7 +19,7 @@ Steam·Epic·Xbox·PlayStation·Nintendo Switch 할인 게임을 한 목록으�
 - 게임 카드 → 액션시트(스토어에서 보기 / 공유하기)
 - 위시리스트(기기 저장), 토스 공유 → Web Share API 순서로 공유
 - 광고·프로모션 없음 (v1.0.5부터 제거. 이전 버전은 git 기록에 있음)
-- 닌텐도 목록의 선정성·저품질 타이틀 필터
+- 닌텐도 Switch는 2026.12에 뺐습니다 (아래 '문제와 해결' 3번)
 
 **웹사이트**
 - 게임 제목 검색: 불러온 할인 목록(콘솔 포함) + CheapShark 제목 검색으로 목록에 없는 Steam·Epic 게임 보충
@@ -31,7 +31,8 @@ Steam·Epic·Xbox·PlayStation·Nintendo Switch 할인 게임을 한 목록으�
 ## 기술 스택
 
 TypeScript, React 18, Vite, `@apps-in-toss/web-framework`, TDS(`@toss/tds-mobile`), Vitest + Testing Library, Vercel
-데이터: CheapShark API(Steam·Epic), PlayStation Store GraphQL, Microsoft Store 검색 API, 닌텐도 KR 스토어 HTML·가격 API, open.er-api(환율)
+데이터: CheapShark API(Steam·Epic), PlayStation Store GraphQL, Microsoft Store 검색 API, open.er-api(환율)
+자동화: GitHub Actions(매일 콘솔 스냅샷 갱신) → Vercel 자동 배포
 
 ## 문제와 해결
 
@@ -45,10 +46,10 @@ TypeScript, React 18, Vite, `@apps-in-toss/web-framework`, TDS(`@toss/tds-mobile
 → 요청을 한 줄로 세워 800ms 간격을 두고, 같은 요청은 10분간 메모리·sessionStorage 캐시로 돌려줍니다. 429는 재시도하지 않고 바로 안내합니다(재시도가 차단을 길게 만들 수 있어서).
 관련: `api/cheapSharkRequest.ts`
 
-**3. 검수 기준에 맞춘 선정성 콘텐츠 필터**
-닌텐도 KR 할인 목록에는 선정적인 저가 타이틀이 섞여 있습니다.
-→ 스냅샷을 만들 때 한 번, 앱에서 읽을 때 한 번 더 거릅니다. 두 곳이 같은 규칙 파일을 import합니다(예전에는 정규식을 복사해 두었다가 규칙이 서로 달라진 적이 있습니다).
-관련: `api/contentRules.js`, `api/contentFilter.ts`
+**3. 콘솔 할인이 몇 주씩 묵음 → 매일 자동 갱신**
+스냅샷은 미니앱 빌드(`npm run build`) 때만 새로 받아서, 웹사이트(`build:web`)는 다시 배포해도 몇 주 전 콘솔 할인을 보여 줬습니다.
+→ GitHub Actions가 매일 06:00 KST에 스냅샷을 받아 바뀐 경우에만 main에 커밋하고, Vercel이 그 푸시로 웹을 다시 배포합니다. `build:web` 앞에도 스냅샷 단계를 붙였습니다. 이 과정에서 HTML을 긁어 와 구조가 바뀌면 깨지기 쉬운 닌텐도 KR 스토어는 목록에서 뺐습니다(찜해 둔 닌텐도 게임도 불러올 때 빠집니다).
+관련: `.github/workflows/update-snapshots.yml`, `scripts/generate-deal-snapshots.mjs`
 
 **4. 토스 밖으로 — 같은 코드를 웹에 올리자 빈 화면**
 미니앱 빌드를 Vercel에 그대로 배포하자 화면이 비었습니다. TDS(`@toss/tds-mobile`)가 토스와 localhost 밖의 도메인에서 실행을 막고, 토스 SDK도 WebView 밖에서 예외를 던졌습니다.
@@ -60,12 +61,13 @@ TypeScript, React 18, Vite, `@apps-in-toss/web-framework`, TDS(`@toss/tds-mobile
 ## 구조
 
 ```text
-scripts/generate-deal-snapshots.mjs   # 빌드 전 콘솔 스토어 스냅샷 생성
+scripts/generate-deal-snapshots.mjs   # 콘솔 스토어 스냅샷 생성 (빌드 전 + 매일 GitHub Actions)
+.github/workflows/update-snapshots.yml # 매일 06:00 KST 스냅샷 갱신·커밋
 src/features/game-deals/              # 토스 미니앱 (TDS)
 ├── GameDealList.tsx                  # 메인 피드 (필터, 더보기)
 ├── GameDealCard.tsx / DealActionSheet.tsx
 ├── useGameDeals.ts / useDealPaging.ts
-├── api/        # 스토어별 클라이언트, CheapShark 요청·캐시, 스냅샷, 콘텐츠 필터, 스토어 링크 — 웹과 공유
+├── api/        # 스토어별 클라이언트, CheapShark 요청·캐시, 스냅샷, 스토어 링크 — 웹과 공유
 └── wishlist/   # 찜 저장·공유
 web/index.html                        # 웹사이트 진입점
 src/web/                              # 웹사이트 (자체 UI)
@@ -88,12 +90,12 @@ npm test             # Vitest
 npm run lint
 npm run typecheck
 npm run build        # prebuild(스냅샷 갱신) → vite build → ait build → gamsale.ait
-npm run build:web    # 웹사이트 → dist-web/
+npm run build:web    # prebuild:web(스냅샷 갱신) → 웹사이트 → dist-web/
 npx vercel deploy --prod
 ```
 
-- `npm run build`는 스냅샷을 새로 받기 위해 네트워크가 필요합니다. 실패한 플랫폼은 이전 스냅샷을 유지합니다.
-- 웹사이트의 콘솔 가격도 스냅샷을 쓰므로, 배포 전에 `npm run snapshot:deals`로 갱신하면 최신 가격이 반영됩니다.
+- `npm run build`와 `npm run build:web`은 스냅샷을 새로 받기 위해 네트워크가 필요합니다. 실패한 플랫폼은 이전 스냅샷을 유지합니다.
+- 웹사이트의 콘솔 가격은 GitHub Actions가 매일 스냅샷을 커밋하면 Vercel이 다시 배포하면서 갱신됩니다. 토스 미니앱은 `.ait`에 스냅샷이 들어 있어서 새로 빌드해 콘솔에 올려야 반영됩니다.
 - 공유는 토스 앱(샌드박스/QR 테스트)에서 토스 공유를 쓰고, 일반 브라우저에서는 클립보드 복사로 대체합니다.
 
 ## 환경변수
@@ -103,14 +105,14 @@ npx vercel deploy --prod
 | 이름 | 용도 |
 |---|---|
 | `VITE_USD_KRW_RATE` | 환율 API 실패 시 폴백 환율 |
-| `VITE_USE_CHEAPSHARK_PROXY`, `VITE_USE_NINTENDO_PROXY`, `VITE_USE_PLAYSTATION_PROXY`, `VITE_USE_XBOX_PROXY`, `VITE_USE_FX_PROXY` | 운영 빌드에서도 프록시 경로로 호출 |
+| `VITE_USE_CHEAPSHARK_PROXY`, `VITE_USE_PLAYSTATION_PROXY`, `VITE_USE_XBOX_PROXY`, `VITE_USE_FX_PROXY` | 운영 빌드에서도 프록시 경로로 호출 |
 
 
 ## 한계와 다음 단계
 
-- 콘솔 딜은 빌드 시점 데이터라 다시 빌드·배포해야 갱신됩니다. 실시간으로 바꾸려면 CORS를 대신 처리할 서버 프록시가 필요합니다.
+- 콘솔 딜은 하루 한 번 갱신되는 스냅샷이라 그 사이에 바뀐 할인은 늦게 반영됩니다. 실시간으로 바꾸려면 CORS를 대신 처리할 서버 프록시가 필요합니다.
 - Steam·Epic·PlayStation·Xbox는 미국 스토어 달러 가격을 환율로 원화 환산한 값이라 한국 스토어 실제 가격과 다를 수 있습니다. 웹에서는 `≈`와 안내 문구로 표시합니다.
-- 스냅샷 스크립트의 PlayStation·Xbox 파싱 로직은 아직 런타임 클라이언트와 중복돼 있습니다(콘텐츠 필터 규칙만 공유).
+- 스냅샷 스크립트의 PlayStation·Xbox 파싱 로직은 아직 런타임 클라이언트와 중복돼 있습니다.
 - 웹의 성인 콘텐츠 필터는 제목 기반이라, 새로 들어온 게임은 놓칠 수 있습니다(`src/web/data/contentFilter.ts`에 패턴 추가).
 
 ## 라이선스

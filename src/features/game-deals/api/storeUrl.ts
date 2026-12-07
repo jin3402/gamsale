@@ -65,8 +65,5 @@ export function resolveStoreUrl(deal: GameDeal): string {
     case 'PlayStation':
       if (isTrustedStoreUrl(direct, 'playstation.com')) return direct
       return `https://store.playstation.com/en-us/search/${query}`
-    case 'Nintendo Switch':
-      if (isTrustedStoreUrl(direct, 'nintendo.co.kr')) return direct
-      return `https://store.nintendo.co.kr/catalogsearch/result/?q=${query}`
   }
 }

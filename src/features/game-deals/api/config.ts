@@ -1,6 +1,6 @@
 /**
  * 개발 중에는 Vite 프록시를 써요.
- * Nintendo/PlayStation은 토스 WebView CORS 때문에 프로덕션에서 직접 호출이 막혀요.
+ * PlayStation은 토스 WebView CORS 때문에 프로덕션에서 직접 호출이 막혀요.
  * → 빌드 시 `npm run snapshot:deals` 스냅샷을 번들에 넣고, 런타임은 그걸 사용해요.
  * CheapShark만 CORS가 열려 직접 호출이 가능해요.
  * Xbox도 CORS가 막혀 스냅샷을 사용해요.
@@ -11,18 +11,6 @@ export const CHEAPSHARK_BASE_URL =
   useDevProxy || import.meta.env.VITE_USE_CHEAPSHARK_PROXY === 'true'
     ? '/api/cheapshark'
     : 'https://www.cheapshark.com/api/1.0'
-
-/** 한국 닌텐도 스토어 (일본 eShop 제외) */
-export const NINTENDO_STORE_BASE_URL =
-  useDevProxy || import.meta.env.VITE_USE_NINTENDO_PROXY === 'true'
-    ? '/api/nintendo-store'
-    : 'https://store.nintendo.co.kr'
-
-/** 한국 닌텐도 가격 API */
-export const NINTENDO_PRICE_BASE_URL =
-  useDevProxy || import.meta.env.VITE_USE_NINTENDO_PROXY === 'true'
-    ? '/api/nintendo-price'
-    : 'https://api.ec.nintendo.com'
 
 /** PlayStation Store GraphQL (할인 목록) */
 export const PLAYSTATION_GRAPHQL_BASE_URL =

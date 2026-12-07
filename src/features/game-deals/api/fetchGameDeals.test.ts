@@ -39,7 +39,7 @@ describe('canLoadMoreDeals', () => {
     const cursor = createInitialLoadMoreCursor()
     expect(canLoadMoreDeals('Xbox', cursor)).toBe(false)
     expect(canLoadMoreDeals('PlayStation', cursor)).toBe(false)
-    expect(canLoadMoreDeals('Nintendo Switch', cursor)).toBe(false)
+    expect(canLoadMoreDeals('Xbox', cursor)).toBe(false)
   })
 
   it('전체 탭은 Steam·Epic 중 하나라도 남아 있으면 더 불러온다', () => {

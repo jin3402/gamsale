@@ -4,7 +4,6 @@ import { fetchMoreSteamDeals, fetchPopularSteamDeals } from './steamClient'
 import { fetchMoreEpicDeals, fetchPopularEpicDeals } from './epicClient'
 import { getUsdKrwRate } from './exchangeRate'
 import { mapCheapSharkDeal } from './mapDeal'
-import { fetchNintendoDeals } from './nintendoClient'
 import { fetchPlayStationDeals } from './playstationClient'
 import { fetchXboxDeals } from './xboxClient'
 import { shuffleForSession } from './sessionShuffle'
@@ -12,7 +11,7 @@ import { shuffleForSession } from './sessionShuffle'
 /**
  * 할인율 순으로 정렬하되, 상위 풀(`TOP_DEAL_POOL_SIZE`) 안에서는 세션마다 순서를 섞어요.
  * 그래야 항상 같은 게임만 맨 위에 노출되지 않고, 앱을 다시 열 때마다 상위권 게임이 바뀌어요.
- * (Steam/Epic/Xbox/PlayStation/Nintendo 등 모든 플랫폼에 동일하게 적용돼요.)
+ * (Steam/Epic/Xbox/PlayStation 등 모든 플랫폼에 동일하게 적용돼요.)
  */
 function sortByDiscount(deals: GameDeal[]) {
   const sorted = [...deals].sort((a, b) => b.discountRate - a.discountRate)
@@ -48,8 +47,6 @@ async function loadPlatformDeals(
       return getSteamDeals(usdKrwRate)
     case 'Epic Games':
       return getEpicDeals(usdKrwRate)
-    case 'Nintendo Switch':
-      return fetchNintendoDeals()
     case 'PlayStation':
       return fetchPlayStationDeals(usdKrwRate)
     case 'Xbox':
@@ -59,7 +56,7 @@ async function loadPlatformDeals(
 
 /**
  * Steam/Epic은 실시간 API (CheapShark).
- * Nintendo/PlayStation/Xbox는 토스 WebView CORS 때문에 빌드 스냅샷(+개발 시 프록시 실시간).
+ * PlayStation/Xbox는 토스 WebView CORS 때문에 빌드 스냅샷(+개발 시 프록시 실시간).
  *
  * 처음엔 화면에 필요한 만큼(DEAL_LIMIT)만 가져와요. 그 이상은 미리 연동해두지 않고,
  * 사용자가 '더보기'로 그 이상을 요청할 때만 `fetchMoreGameDeals`가 실시간으로 더 가져와요.
@@ -77,7 +74,6 @@ export async function fetchGameDeals(platform: '전체' | Platform): Promise<Gam
   const consoleResults = await Promise.allSettled([
     loadPlatformDeals('PlayStation', usdKrwRate),
     loadPlatformDeals('Xbox', usdKrwRate),
-    loadPlatformDeals('Nintendo Switch', usdKrwRate),
   ])
 
   for (const result of consoleResults) {
@@ -124,7 +120,7 @@ export function createInitialLoadMoreCursor(): LoadMoreCursor {
 }
 
 /**
- * 콘솔(Xbox/PlayStation/Nintendo)은 토스 WebView CORS 때문에 빌드 스냅샷 크기가 한계라
+ * 콘솔(Xbox/PlayStation)은 토스 WebView CORS 때문에 빌드 스냅샷 크기가 한계라
  * 실시간으로 더 가져올 수 없어요. Steam/Epic만 CORS가 열려 있어 진짜 무한 로딩이 가능해요.
  */
 export function canLoadMoreDeals(platform: '전체' | Platform, cursor: LoadMoreCursor): boolean {

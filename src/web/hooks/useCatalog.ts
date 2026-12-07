@@ -17,7 +17,6 @@ const INITIAL: Record<PlatformKey, PlatformState> = {
   epic: { status: 'loading', deals: [] },
   ps: { status: 'loading', deals: [] },
   xbox: { status: 'loading', deals: [] },
-  switch: { status: 'loading', deals: [] },
 }
 
 function errorMessage(error: unknown) {
@@ -44,7 +43,7 @@ export function useCatalog() {
       setRate(usdKrwRate)
 
       // 스냅샷 플랫폼을 먼저 시작해서 첫 화면이 빨리 채워지게 해요.
-      const order: PlatformKey[] = ['ps', 'xbox', 'switch', 'steam', 'epic']
+      const order: PlatformKey[] = ['ps', 'xbox', 'steam', 'epic']
       await Promise.all(
         order.map(async (key) => {
           try {

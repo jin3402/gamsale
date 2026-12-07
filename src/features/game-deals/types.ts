@@ -1,6 +1,5 @@
 export type Platform =
   | 'Steam'
-  | 'Nintendo Switch'
   | 'PlayStation'
   | 'Xbox'
   | 'Epic Games'

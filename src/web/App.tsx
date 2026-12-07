@@ -300,7 +300,7 @@ export default function App() {
       <footer className="footer">
         <p>
           Steam·Epic 가격은 <a href="https://www.cheapshark.com" target="_blank" rel="noopener noreferrer">CheapShark</a>의 미국 스토어 가격을
-          {catalog.rate ? ` 1달러 = ${formatCount(Math.round(catalog.rate))}원으로` : ''} 환산한 값이에요. PlayStation·Xbox·Switch 가격은 {snapshotDate} 기준이에요.
+          {catalog.rate ? ` 1달러 = ${formatCount(Math.round(catalog.rate))}원으로` : ''} 환산한 값이에요. PlayStation·Xbox 가격은 {snapshotDate} 기준이에요.
         </p>
         <p className="muted">게임 이름·이미지의 권리는 각 권리자에게 있어요. 구매 전 스토어에서 최종 가격을 확인해 주세요.</p>
       </footer>
