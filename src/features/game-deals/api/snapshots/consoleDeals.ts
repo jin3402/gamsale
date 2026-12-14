@@ -6,7 +6,7 @@ export const consoleDealSnapshot: {
   playstation: GameDeal[]
   xbox: GameDeal[]
 } = {
-  "generatedAt": "2026-12-13T08:59:00.333Z",
+  "generatedAt": "2026-12-14T09:20:44.840Z",
   "playstation": [
     {
       "id": "ps-UP1018-PPSA01593_00-HOGWARTSLGCYDELX",
@@ -69,6 +69,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI2MAINSIEAPS500"
     },
     {
+      "id": "ps-UP1018-CUSA10992_00-INJUSTICE2LE0000",
+      "title": "Injustice™ 2 - Legendary Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/yvD6OvUcyKOjdWMRwWAtJuZ7tKWQ6VHv.png",
+      "originalPrice": 86986,
+      "salePrice": 8686,
+      "discountRate": 90,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP1018-CUSA10992_00-INJUSTICE2LE0000"
+    },
+    {
       "id": "ps-UP1018-PPSA01617_00-MK11ULTIMATEKOLL",
       "title": "Mortal Kombat 11 Ultimate PS4 & PS5",
       "platform": "PlayStation",
@@ -87,16 +97,6 @@ export const consoleDealSnapshot: {
       "salePrice": 13036,
       "discountRate": 90,
       "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DISAGA000000SIEA"
-    },
-    {
-      "id": "ps-UP1018-CUSA10992_00-INJUSTICE2LE0000",
-      "title": "Injustice™ 2 - Legendary Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP1018/CUSA10992_00/yvD6OvUcyKOjdWMRwWAtJuZ7tKWQ6VHv.png",
-      "originalPrice": 86986,
-      "salePrice": 8686,
-      "discountRate": 90,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP1018-CUSA10992_00-INJUSTICE2LE0000"
     },
     {
       "id": "ps-UP2047-PPSA02873_00-SRTTRPS5SIEA0000",
@@ -169,14 +169,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1001-CUSA03652_00-MAFIATRILOGYDEFI"
     },
     {
-      "id": "ps-UP0700-PPSA04220_00-JASBRMAINGAME000",
-      "title": "JoJo's Bizarre Adventure: All-Star Battle R PS4 & PS5",
+      "id": "ps-UP1001-CUSA13050_00-BIO2REMASTERED00",
+      "title": "BioShock 2: Legacy Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1221/cLi1ELrxkMNIBcDSuOBeGyAd.png",
-      "originalPrice": 72486,
-      "salePrice": 14486,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0817/74c703065ceb7d1a636e5bf846534304cfac954d03ef649c.png",
+      "originalPrice": 28985,
+      "salePrice": 5786,
       "discountRate": 80,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA04220_00-JASBRMAINGAME000"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-CUSA13050_00-BIO2REMASTERED00"
     },
     {
       "id": "ps-UP1018-PPSA07570_00-MKONEKR000EXPANS",
@@ -189,24 +189,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1018-PPSA07570_00-MKONEKR000EXPANS"
     },
     {
-      "id": "ps-UP1001-CUSA13050_00-BIO2REMASTERED00",
-      "title": "BioShock 2: Legacy Edition",
+      "id": "ps-UP0700-PPSA04220_00-JASBRMAINGAME000",
+      "title": "JoJo's Bizarre Adventure: All-Star Battle R PS4 & PS5",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0817/74c703065ceb7d1a636e5bf846534304cfac954d03ef649c.png",
-      "originalPrice": 28985,
-      "salePrice": 5786,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1221/cLi1ELrxkMNIBcDSuOBeGyAd.png",
+      "originalPrice": 72486,
+      "salePrice": 14486,
       "discountRate": 80,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-CUSA13050_00-BIO2REMASTERED00"
-    },
-    {
-      "id": "ps-UP1001-PPSA36864_00-MAFIA3DEPS500000",
-      "title": "Mafia III: Definitive Edition for PS5®",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1622/b2172f3cb56ff12073ead33f8127867bdc7755a8c4e56522.png",
-      "originalPrice": 43486,
-      "salePrice": 8686,
-      "discountRate": 80,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-PPSA36864_00-MAFIA3DEPS500000"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA04220_00-JASBRMAINGAME000"
     },
     {
       "id": "ps-UP0102-PPSA04288_00-BH2R000000000001",
@@ -217,6 +207,16 @@ export const consoleDealSnapshot: {
       "salePrice": 11586,
       "discountRate": 80,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA04288_00-BH2R000000000001"
+    },
+    {
+      "id": "ps-UP1001-PPSA36864_00-MAFIA3DEPS500000",
+      "title": "Mafia III: Definitive Edition for PS5®",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1622/b2172f3cb56ff12073ead33f8127867bdc7755a8c4e56522.png",
+      "originalPrice": 43486,
+      "salePrice": 8686,
+      "discountRate": 80,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-PPSA36864_00-MAFIA3DEPS500000"
     },
     {
       "id": "ps-UP0001-CUSA18522_00-ACVACODACOBUNDLE",
@@ -279,6 +279,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0002-CUSA12125_00-SPYROTRILOGY0001"
     },
     {
+      "id": "ps-UP0102-PPSA07411_00-RE4RMAINGAME0000",
+      "title": "Resident Evil 4",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0706/EVWyZD63pahuh95eKloFaJuC.png",
+      "originalPrice": 57986,
+      "salePrice": 14486,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA07411_00-RE4RMAINGAME0000"
+    },
+    {
       "id": "ps-UP0102-PPSA01442_00-DMC5SE0000000001",
       "title": "Devil May Cry 5 Special Edition",
       "platform": "PlayStation",
@@ -297,16 +307,6 @@ export const consoleDealSnapshot: {
       "salePrice": 7236,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0006-CUSA05770_00-BATTLEFRONTII000"
-    },
-    {
-      "id": "ps-UP0102-PPSA07411_00-RE4RMAINGAME0000",
-      "title": "Resident Evil 4",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0706/EVWyZD63pahuh95eKloFaJuC.png",
-      "originalPrice": 57986,
-      "salePrice": 14486,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA07411_00-RE4RMAINGAME0000"
     },
     {
       "id": "ps-UP0002-CUSA04762_00-CODIWTHEGAME0001",
@@ -347,16 +347,6 @@ export const consoleDealSnapshot: {
       "salePrice": 9048,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0292-PPSA06516_00-RISKOFRAIN2SIEA0"
-    },
-    {
-      "id": "ps-UP0700-PPSA09790_00-DBFLEGENDARYED00",
-      "title": "DRAGON BALL FighterZ - Legendary Edition PS4 & PS5",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1611/ac1ad581df4da9bb4610aa8e468162cfa483d715a233ed83.png",
-      "originalPrice": 159486,
-      "salePrice": 39861,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA09790_00-DBFLEGENDARYED00"
     },
     {
       "id": "ps-UP0002-PPSA01628_00-CODCWTHEGAME0001",
@@ -419,16 +409,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0002-PPSA01649_00-CODMW2CROSSGEN01"
     },
     {
-      "id": "ps-UP0082-CUSA05532_00-FFXIIGAMEPS400NA",
-      "title": "Final Fantasy XII The Zodiac Age",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP0082/CUSA05532_00/oPNs22FnkTZrFUIxpp07GvmJ0xPwUX0T.png",
-      "originalPrice": 72486,
-      "salePrice": 21736,
-      "discountRate": 70,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA05532_00-FFXIIGAMEPS400NA"
-    },
-    {
       "id": "ps-UP1001-PPSA34299_00-WWE2K26000000000",
       "title": "WWE 2K26 Standard Edition",
       "platform": "PlayStation",
@@ -479,16 +459,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0002-CUSA00242_00-D3ETERNALCOLL000"
     },
     {
-      "id": "ps-UP9000-CUSA11456_00-GHOSTDIRECTORPS4",
-      "title": "Ghost of Tsushima DIRECTOR’S CUT",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/c16gs6a7lbAYzPf7ZTikbH1c.png",
-      "originalPrice": 86986,
-      "salePrice": 28696,
-      "discountRate": 67,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA11456_00-GHOSTDIRECTORPS4"
-    },
-    {
       "id": "ps-UP1003-CUSA13338_00-DOOMETERNALDELUX",
       "title": "DOOM Eternal Deluxe Edition - PS4 & PS5",
       "platform": "PlayStation",
@@ -497,6 +467,16 @@ export const consoleDealSnapshot: {
       "salePrice": 23910,
       "discountRate": 67,
       "dealUrl": "https://store.playstation.com/en-us/product/UP1003-CUSA13338_00-DOOMETERNALDELUX"
+    },
+    {
+      "id": "ps-UP9000-CUSA11456_00-GHOSTDIRECTORPS4",
+      "title": "Ghost of Tsushima DIRECTOR’S CUT",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2322/c16gs6a7lbAYzPf7ZTikbH1c.png",
+      "originalPrice": 86986,
+      "salePrice": 28696,
+      "discountRate": 67,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA11456_00-GHOSTDIRECTORPS4"
     },
     {
       "id": "ps-UP9000-CUSA24769_00-GT7STD0000000PS4",
@@ -539,6 +519,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1001-CUSA03980_00-BIOSHOCKCOMPLETE"
     },
     {
+      "id": "ps-UP2047-PPSA21705_00-KINGDOM2GOLDSIEA",
+      "title": "Kingdom Come: Deliverance II Royal Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/3014/75f3538bc7965480f3e561221250f656b9a9c9e276a816ec.png",
+      "originalPrice": 130485,
+      "salePrice": 45661,
+      "discountRate": 65,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA21705_00-KINGDOM2GOLDSIEA"
+    },
+    {
       "id": "ps-UP0002-CUSA13795_00-CRASHTEAMRACING1",
       "title": "Crash™ Team Racing Nitro-Fueled",
       "platform": "PlayStation",
@@ -559,26 +549,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP6312-PPSA17669_00-DELUXEPACK202600"
     },
     {
-      "id": "ps-UP0700-PPSA04220_00-JASBRUTEDITION00",
-      "title": "JoJo's Bizarre Adventure: All-Star Battle R Ultimate Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0723/3c0edef1df4db7574bf63e24f9a6ffb551c9a095ef83aeeb.png",
-      "originalPrice": 123235,
-      "salePrice": 43123,
-      "discountRate": 65,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA04220_00-JASBRUTEDITION00"
-    },
-    {
-      "id": "ps-UP2047-PPSA21705_00-KINGDOM2GOLDSIEA",
-      "title": "Kingdom Come: Deliverance II Royal Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/3014/75f3538bc7965480f3e561221250f656b9a9c9e276a816ec.png",
-      "originalPrice": 130485,
-      "salePrice": 45661,
-      "discountRate": 65,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA21705_00-KINGDOM2GOLDSIEA"
-    },
-    {
       "id": "ps-UP0177-PPSA10872_00-APPLICATION00000",
       "title": "Persona 3 Reload PS4 & PS5",
       "platform": "PlayStation",
@@ -587,6 +557,16 @@ export const consoleDealSnapshot: {
       "salePrice": 30435,
       "discountRate": 65,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0177-PPSA10872_00-APPLICATION00000"
+    },
+    {
+      "id": "ps-UP0700-PPSA04220_00-JASBRUTEDITION00",
+      "title": "JoJo's Bizarre Adventure: All-Star Battle R Ultimate Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0723/3c0edef1df4db7574bf63e24f9a6ffb551c9a095ef83aeeb.png",
+      "originalPrice": 123235,
+      "salePrice": 43123,
+      "discountRate": 65,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA04220_00-JASBRUTEDITION00"
     },
     {
       "id": "ps-UP0002-CUSA11100_00-CODBO4DELUXE0001",
@@ -729,6 +709,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA03639_00-BROS0DLXEDITION0"
     },
     {
+      "id": "ps-UP0082-PPSA10664_00-SEIA0000000000CE",
+      "title": "FINAL FANTASY XVI COMPLETE EDITION",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0604/fd3ae810ecbf18e6e8229c0802548ee583addce20fcd15ee.png",
+      "originalPrice": 101485,
+      "salePrice": 40586,
+      "discountRate": 60,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-PPSA10664_00-SEIA0000000000CE"
+    },
+    {
       "id": "ps-UP0700-PPSA27501_00-OPPW4LGDEDITION0",
       "title": "ONE PIECE: PIRATE WARRIORS 4 Legendary Edition PS4 & PS5",
       "platform": "PlayStation",
@@ -739,14 +729,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA27501_00-OPPW4LGDEDITION0"
     },
     {
-      "id": "ps-UP0082-PPSA10664_00-SEIA0000000000CE",
-      "title": "FINAL FANTASY XVI COMPLETE EDITION",
+      "id": "ps-UP0102-PPSA04400_00-BH70000000000001",
+      "title": "RESIDENT EVIL 7 biohazard",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202409/0604/fd3ae810ecbf18e6e8229c0802548ee583addce20fcd15ee.png",
-      "originalPrice": 101485,
-      "salePrice": 40586,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
+      "originalPrice": 28985,
+      "salePrice": 11586,
       "discountRate": 60,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-PPSA10664_00-SEIA0000000000CE"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA04400_00-BH70000000000001"
     },
     {
       "id": "ps-EP2566-PPSA23770_00-REMATCHULTIMATE0",
@@ -849,16 +839,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0006-PPSA32814_00-CFB27DLXEDTNBNDL"
     },
     {
-      "id": "ps-UP1004-PPSA03420_00-GTAVCROSSGENBUND",
-      "title": "Grand Theft Auto V (PS4™ & PS5™)",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/1409/oltI7Zc96usbdvhVVXcV1EAi.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP1004-PPSA03420_00-GTAVCROSSGENBUND"
-    },
-    {
       "id": "ps-EP0006-PPSA23566_00-ULTIMATEEDITION0",
       "title": "UFC® 6 Ultimate Edition",
       "platform": "PlayStation",
@@ -869,16 +849,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/EP0006-PPSA23566_00-ULTIMATEEDITION0"
     },
     {
-      "id": "ps-UP0006-PPSA34063_00-NHL27DELUXEDITON",
-      "title": "NHL® 27 Deluxe Edition PS5",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2200/6ddfafdc1a8e040aedb4f713823c5eae30d7bb2eee3017e3.png",
-      "originalPrice": 144986,
-      "salePrice": 72486,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0006-PPSA34063_00-NHL27DELUXEDITON"
-    },
-    {
       "id": "ps-EP3969-PPSA11386_00-007FLDELUXE00000",
       "title": "007 First Light - Deluxe Edition",
       "platform": "PlayStation",
@@ -887,6 +857,26 @@ export const consoleDealSnapshot: {
       "salePrice": 57986,
       "discountRate": 50,
       "dealUrl": "https://store.playstation.com/en-us/product/EP3969-PPSA11386_00-007FLDELUXE00000"
+    },
+    {
+      "id": "ps-UP1004-PPSA03420_00-GTAVCROSSGENBUND",
+      "title": "Grand Theft Auto V (PS4™ & PS5™)",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/1409/oltI7Zc96usbdvhVVXcV1EAi.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP1004-PPSA03420_00-GTAVCROSSGENBUND"
+    },
+    {
+      "id": "ps-UP0006-PPSA34063_00-NHL27DELUXEDITON",
+      "title": "NHL® 27 Deluxe Edition PS5",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2200/6ddfafdc1a8e040aedb4f713823c5eae30d7bb2eee3017e3.png",
+      "originalPrice": 144986,
+      "salePrice": 72486,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0006-PPSA34063_00-NHL27DELUXEDITON"
     },
     {
       "id": "ps-UP0700-PPSA06774_00-ARMOREDCORE60000",
@@ -919,16 +909,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1003-PPSA24884_00-PREMIUMBUNDLE000"
     },
     {
-      "id": "ps-UP9000-PPSA03016_00-MSM2DDE000000000",
-      "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/bf9002aa05ee78610179d978eb5f1cb877cfd81828507f33.png",
-      "originalPrice": 115985,
-      "salePrice": 57986,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA03016_00-MSM2DDE000000000"
-    },
-    {
       "id": "ps-JP9200-PPSA24487_00-MARBUNDLE0000001",
       "title": "Marathon",
       "platform": "PlayStation",
@@ -937,6 +917,16 @@ export const consoleDealSnapshot: {
       "salePrice": 28985,
       "discountRate": 50,
       "dealUrl": "https://store.playstation.com/en-us/product/JP9200-PPSA24487_00-MARBUNDLE0000001"
+    },
+    {
+      "id": "ps-UP9000-PPSA03016_00-MSM2DDE000000000",
+      "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1301/bf9002aa05ee78610179d978eb5f1cb877cfd81828507f33.png",
+      "originalPrice": 115985,
+      "salePrice": 57986,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA03016_00-MSM2DDE000000000"
     },
     {
       "id": "ps-UP0102-PPSA02632_00-SF600000STANDARD",
@@ -1009,14 +999,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA01473_00-RIFTDIGITALDELUX"
     },
     {
-      "id": "ps-UP0700-PPSA26175_00-MHAAJULTEDITION0",
-      "title": "MY HERO ACADEMIA: All’s Justice - Ultimate Edition",
+      "id": "ps-UP9000-CUSA00900_00-BLOODBORNE000000",
+      "title": "Bloodborne™",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1020/a2a0c0ecc402addacec1b9dc48c878609e9b135b40ee3661.png",
-      "originalPrice": 144986,
-      "salePrice": 72486,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0713/WSZqsrnejjt85wYmUqeBQvMQ.png",
+      "originalPrice": 28985,
+      "salePrice": 14486,
       "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA26175_00-MHAAJULTEDITION0"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA00900_00-BLOODBORNE000000"
+    },
+    {
+      "id": "ps-UP0036-PPSA02181_00-GGSTPS5US0000100",
+      "title": "Guilty Gear -Strive-",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202101/2010/qE8bOi1sF4TMVuUJxESUDU2G.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0036-PPSA02181_00-GGSTPS5US0000100"
     },
     {
       "id": "ps-UP6312-PPSA25258_00-0798186762418504",
@@ -1039,44 +1039,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP6312-PPSA26136_00-0074184226734561"
     },
     {
-      "id": "ps-UP0036-PPSA02181_00-GGSTPS5US0000100",
-      "title": "Guilty Gear -Strive-",
+      "id": "ps-UP0700-PPSA26175_00-MHAAJULTEDITION0",
+      "title": "MY HERO ACADEMIA: All’s Justice - Ultimate Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202101/2010/qE8bOi1sF4TMVuUJxESUDU2G.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1020/a2a0c0ecc402addacec1b9dc48c878609e9b135b40ee3661.png",
+      "originalPrice": 144986,
+      "salePrice": 72486,
       "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0036-PPSA02181_00-GGSTPS5US0000100"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA26175_00-MHAAJULTEDITION0"
     },
     {
-      "id": "ps-UP9000-CUSA00900_00-BLOODBORNE000000",
-      "title": "Bloodborne™",
+      "id": "ps-UP0700-PPSA06774_00-ARMOREDCORE6DX00",
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™ - Deluxe Edition PS4 & PS5",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0713/WSZqsrnejjt85wYmUqeBQvMQ.png",
-      "originalPrice": 28985,
-      "salePrice": 14486,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/028dc00001bdd99d6ca4357abf66a476a121e86bf7d80d88.png",
+      "originalPrice": 101485,
+      "salePrice": 50736,
       "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA00900_00-BLOODBORNE000000"
-    },
-    {
-      "id": "ps-UP9000-CUSA08344_00-DETROIT000000001",
-      "title": "Detroit: Become Human",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2119/wl4DB5QGzlEHAXy1KLUVgOAu.png",
-      "originalPrice": 28985,
-      "salePrice": 14486,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA08344_00-DETROIT000000001"
-    },
-    {
-      "id": "ps-UP0949-CUSA04195_00-ALLLEG0000000000",
-      "title": "Brawlhalla All Legends (Current and Future)",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0918/a06d9ad238d7145482df413d8749cbc445f3508cb87b91f6.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0949-CUSA04195_00-ALLLEG0000000000"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA06774_00-ARMOREDCORE6DX00"
     },
     {
       "id": "ps-EP9000-PPSA15421_00-FULLGAME00000001",
@@ -1089,14 +1069,34 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/EP9000-PPSA15421_00-FULLGAME00000001"
     },
     {
-      "id": "ps-UP3501-CUSA08661_00-WORLDTOURRESERVE",
-      "title": "theHunter: Call of the Wild™ - World Tour Reserve Bundle",
+      "id": "ps-UP0949-CUSA04195_00-ALLLEG0000000000",
+      "title": "Brawlhalla All Legends (Current and Future)",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1911/c5240055476b582d3bd877791f6204170a5be2eb73758c8e.png",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202604/0918/a06d9ad238d7145482df413d8749cbc445f3508cb87b91f6.png",
       "originalPrice": 57986,
       "salePrice": 28985,
       "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-WORLDTOURRESERVE"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0949-CUSA04195_00-ALLLEG0000000000"
+    },
+    {
+      "id": "ps-UP9000-CUSA08344_00-DETROIT000000001",
+      "title": "Detroit: Become Human",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2119/wl4DB5QGzlEHAXy1KLUVgOAu.png",
+      "originalPrice": 28985,
+      "salePrice": 14486,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA08344_00-DETROIT000000001"
+    },
+    {
+      "id": "ps-UP0700-PPSA24702_00-DLTS0DLXEDITION0",
+      "title": "Digimon Story Time Stranger Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1320/2bde23922d21e55abb4102274eb532d333dd2233ec52e48c.png",
+      "originalPrice": 144986,
+      "salePrice": 72486,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA24702_00-DLTS0DLXEDITION0"
     },
     {
       "id": "ps-UP0700-PPSA26175_00-MAINGAME00000000",
@@ -1109,14 +1109,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA26175_00-MAINGAME00000000"
     },
     {
-      "id": "ps-UP0700-PPSA24702_00-DLTS0DLXEDITION0",
-      "title": "Digimon Story Time Stranger Deluxe Edition",
+      "id": "ps-UP3501-CUSA08661_00-WORLDTOURRESERVE",
+      "title": "theHunter: Call of the Wild™ - World Tour Reserve Bundle",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202505/1320/2bde23922d21e55abb4102274eb532d333dd2233ec52e48c.png",
-      "originalPrice": 144986,
-      "salePrice": 72486,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1911/c5240055476b582d3bd877791f6204170a5be2eb73758c8e.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
       "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA24702_00-DLTS0DLXEDITION0"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-WORLDTOURRESERVE"
+    },
+    {
+      "id": "ps-HP0177-PPSA25427_00-DELUXEEDITION001",
+      "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 Deluxe Edition PS4 & PS5",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/1708/d72be95d4323860178ab7ec934abafd9d7f4f4dc14916072.png",
+      "originalPrice": 72486,
+      "salePrice": 36236,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/HP0177-PPSA25427_00-DELUXEEDITION001"
     },
     {
       "id": "ps-UP1456-PPSA28723_00-NASCAR25BASEGAME",
@@ -1139,16 +1149,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA00900_00-BLOODBORNECOMPLE"
     },
     {
-      "id": "ps-UP0700-PPSA06774_00-ARMOREDCORE6DX00",
-      "title": "ARMORED CORE™ VI FIRES OF RUBICON™ - Deluxe Edition PS4 & PS5",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/2800/028dc00001bdd99d6ca4357abf66a476a121e86bf7d80d88.png",
-      "originalPrice": 101485,
-      "salePrice": 50736,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA06774_00-ARMOREDCORE6DX00"
-    },
-    {
       "id": "ps-UP0006-PPSA19534_00-SANTIAGODELUXE00",
       "title": "Battlefield™ 6 Game of the Year Edition",
       "platform": "PlayStation",
@@ -1167,6 +1167,16 @@ export const consoleDealSnapshot: {
       "salePrice": 31885,
       "discountRate": 45,
       "dealUrl": "https://store.playstation.com/en-us/product/UP5167-PPSA11332_00-HOUSEFLIPPER02US"
+    },
+    {
+      "id": "ps-JP0102-PPSA26873_00-FULLGAME00000001",
+      "title": "Monster Hunter Stories 3: Twisted Reflection",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1005/d3bddde70d5167a8df11eb231c2ec045f7b8dcb89559ad6c.png",
+      "originalPrice": 101485,
+      "salePrice": 55811,
+      "discountRate": 45,
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0102-PPSA26873_00-FULLGAME00000001"
     },
     {
       "id": "ps-UP9000-CUSA07820_00-THELASTOFUSPART2",
@@ -1219,16 +1229,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1003-PPSA21203_00-ALTARDELUXEED000"
     },
     {
-      "id": "ps-EB0236-PPSA28336_00-STALKER2UA000000",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/de7e107b83a2a6024ea287ee615643edf20429d1104b85cf.png",
-      "originalPrice": 86986,
-      "salePrice": 52186,
-      "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/EB0236-PPSA28336_00-STALKER2UA000000"
-    },
-    {
       "id": "ps-UP9000-PPSA29487_00-0000000000000000",
       "title": "The Last of Us™ Complete",
       "platform": "PlayStation",
@@ -1239,14 +1239,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA29487_00-0000000000000000"
     },
     {
-      "id": "ps-UP8236-PPSA20447_00-0119011093070089",
-      "title": "The First Berserker: Khazan Deluxe Edition",
+      "id": "ps-EB0236-PPSA28336_00-STALKER2UA000000",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202411/1402/49c54e3b9d823c4d169a012881d472efcea0c8399ab7875a.png",
-      "originalPrice": 101485,
-      "salePrice": 60886,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/0416/de7e107b83a2a6024ea287ee615643edf20429d1104b85cf.png",
+      "originalPrice": 86986,
+      "salePrice": 52186,
       "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP8236-PPSA20447_00-0119011093070089"
+      "dealUrl": "https://store.playstation.com/en-us/product/EB0236-PPSA28336_00-STALKER2UA000000"
     },
     {
       "id": "ps-UP9000-PPSA07632_00-SAROSDELUXE00000",
@@ -1289,14 +1289,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP1685-PPSA10261_00-0042162288945083"
     },
     {
-      "id": "ps-UP0006-PPSA24662_00-SEASONEDITIONN26",
-      "title": "F1® 25: 2026 Season Pack",
+      "id": "ps-UP0102-PPSA02530_00-PRAGMATA00000000",
+      "title": "PRAGMATA",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/1913/6b7036f50275fa10b4842a4a9d681f7def86c8927f1d8a86.png",
-      "originalPrice": 43486,
-      "salePrice": 28260,
-      "discountRate": 35,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0006-PPSA24662_00-SEASONEDITIONN26"
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
+      "originalPrice": 86986,
+      "salePrice": 57406,
+      "discountRate": 34,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02530_00-PRAGMATA00000000"
     },
     {
       "id": "ps-UP9000-PPSA21564_00-0000000000000000",
@@ -1307,16 +1307,6 @@ export const consoleDealSnapshot: {
       "salePrice": 57406,
       "discountRate": 34,
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA21564_00-0000000000000000"
-    },
-    {
-      "id": "ps-UP0102-PPSA02530_00-PRAGMATA00000000",
-      "title": "PRAGMATA",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/2605/3d57b6ae9b22a4982f0272ef1c716ebbfee59b7ea1fe60af.png",
-      "originalPrice": 86986,
-      "salePrice": 57406,
-      "discountRate": 34,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02530_00-PRAGMATA00000000"
     },
     {
       "id": "ps-UP0102-PPSA09663_00-DD2DLCTU20000001",
@@ -1337,6 +1327,16 @@ export const consoleDealSnapshot: {
       "salePrice": 86116,
       "discountRate": 34,
       "dealUrl": "https://store.playstation.com/en-us/product/JP0700-PPSA22969_00-SAOVEDLXEDITION0"
+    },
+    {
+      "id": "ps-UP9000-PPSA17905_00-HFWCE00000000000",
+      "title": "Horizon Forbidden West™ Complete Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202309/2015/7c170d967a56776d9e1dc5ebaf45fefccbe9f12ef3fc752e.png",
+      "originalPrice": 86986,
+      "salePrice": 57406,
+      "discountRate": 34,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA17905_00-HFWCE00000000000"
     },
     {
       "id": "ps-UP0781-PPSA36585_00-0855472689709905",
@@ -1369,16 +1369,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/JP0700-PPSA24913_00-ACEC8DLXEDITION0"
     },
     {
-      "id": "ps-JP9000-PPSA15595_00-MTFSUE0000000000",
-      "title": "MARVEL Tōkon: Fighting Souls Ultimate Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0508/3765e2644e663760d9dbf672546cee1cda43cfc681b48436.png",
-      "originalPrice": 144986,
-      "salePrice": 101485,
-      "discountRate": 30,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP9000-PPSA15595_00-MTFSUE0000000000"
-    },
-    {
       "id": "ps-EP1833-PPSA02391_00-DADELUXEEDITION0",
       "title": "Dune: Awakening - Deluxe Edition",
       "platform": "PlayStation",
@@ -1389,14 +1379,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/EP1833-PPSA02391_00-DADELUXEEDITION0"
     },
     {
-      "id": "ps-UP1001-PPSA01494_00-VAULTHUNTERPASS0",
-      "title": "Borderlands®4: Vault Hunter Pack",
+      "id": "ps-JP9000-PPSA15595_00-MTFSUE0000000000",
+      "title": "MARVEL Tōkon: Fighting Souls Ultimate Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2322/38c5508e1014ee64549351a06a4752f5b2f98996a542a35f.png",
-      "originalPrice": 72486,
-      "salePrice": 50736,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0508/3765e2644e663760d9dbf672546cee1cda43cfc681b48436.png",
+      "originalPrice": 144986,
+      "salePrice": 101485,
       "discountRate": 30,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-PPSA01494_00-VAULTHUNTERPASS0"
+      "dealUrl": "https://store.playstation.com/en-us/product/JP9000-PPSA15595_00-MTFSUE0000000000"
     },
     {
       "id": "ps-UP0700-PPSA15211_00-DBSZ0NEOEDITION0",
@@ -1407,6 +1397,16 @@ export const consoleDealSnapshot: {
       "salePrice": 81186,
       "discountRate": 30,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA15211_00-DBSZ0NEOEDITION0"
+    },
+    {
+      "id": "ps-UP1001-PPSA01494_00-VAULTHUNTERPASS0",
+      "title": "Borderlands®4: Vault Hunter Pack",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/2322/38c5508e1014ee64549351a06a4752f5b2f98996a542a35f.png",
+      "originalPrice": 72486,
+      "salePrice": 50736,
+      "discountRate": 30,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP1001-PPSA01494_00-VAULTHUNTERPASS0"
     },
     {
       "id": "ps-UP8062-CUSA20499_00-7502140045575654",
@@ -1469,16 +1469,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP2430-PPSA26578_00-PLYXFUMIMOUSEPS5"
     },
     {
-      "id": "ps-HP7588-PPSA28050_00-SET0100000000000",
-      "title": "Stupid Never Dies: Glorious Idiot Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2405/da5af01fd26dad991d01a19e4a0a019dd230d3be28f3c2b9.png",
-      "originalPrice": 86986,
-      "salePrice": 65236,
-      "discountRate": 25,
-      "dealUrl": "https://store.playstation.com/en-us/product/HP7588-PPSA28050_00-SET0100000000000"
-    },
-    {
       "id": "ps-UP0102-PPSA07862_00-MHWILDSCOLLPACK0",
       "title": "Monster Hunter Wilds Gold Edition",
       "platform": "PlayStation",
@@ -1499,14 +1489,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA01413_00-HELLDIVERS2SCE00"
     },
     {
-      "id": "ps-UP0700-PPSA08084_00-ATREMASTER001PS5",
-      "title": "DRAGON BALL Z: KAKAROT",
+      "id": "ps-HP7588-PPSA28050_00-SET0100000000000",
+      "title": "Stupid Never Dies: Glorious Idiot Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202301/0921/rsiZucmepcNwIbIvMLradwwu.png",
-      "originalPrice": 28985,
-      "salePrice": 21736,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2405/da5af01fd26dad991d01a19e4a0a019dd230d3be28f3c2b9.png",
+      "originalPrice": 86986,
+      "salePrice": 65236,
       "discountRate": 25,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA08084_00-ATREMASTER001PS5"
+      "dealUrl": "https://store.playstation.com/en-us/product/HP7588-PPSA28050_00-SET0100000000000"
+    },
+    {
+      "id": "ps-EB2076-PPSA32793_00-VALORMORTIS00001",
+      "title": "Valor Mortis Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2122/1e77fee501638d6b52bce9bdf57d7d5f3c72ffcf57387186.png",
+      "originalPrice": 86986,
+      "salePrice": 65236,
+      "discountRate": 25,
+      "dealUrl": "https://store.playstation.com/en-us/product/EB2076-PPSA32793_00-VALORMORTIS00001"
     }
   ],
   "xbox": [
@@ -1631,16 +1631,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/BWMH951M3G3P"
     },
     {
-      "id": "xbox-C4VHLVCM017T",
-      "title": "DRAGON BALL XENOVERSE 2 Deluxe Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.165.67436861878584280.4769056d-3614-4af0-912a-ea87e9f4ba5d.688d6553-cefc-49d1-bbda-d61c1c0bacf2",
-      "originalPrice": 57986,
-      "salePrice": 11586,
-      "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/C4VHLVCM017T"
-    },
-    {
       "id": "xbox-9P8PS6993LSL",
       "title": "Gears of War: Reloaded",
       "platform": "Xbox",
@@ -1651,14 +1641,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P8PS6993LSL"
     },
     {
-      "id": "xbox-9P33VJGVPHVP",
-      "title": "ARK: Survival Ascended",
+      "id": "xbox-9N9PCZWHVP2L",
+      "title": "Warhammer 40,000: Space Marine 2",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
-      "originalPrice": 65236,
-      "salePrice": 16298,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.939.13528912654162373.752dd58c-93b6-40eb-ba0f-2d5ce3229dff.c6499c2f-2c1f-4613-9031-089cbe7d35d9",
+      "originalPrice": 101485,
+      "salePrice": 25360,
       "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P33VJGVPHVP"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N9PCZWHVP2L"
     },
     {
       "id": "xbox-9N2S04LGXXH4",
@@ -1691,14 +1681,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P5MBBFF3RNT"
     },
     {
-      "id": "xbox-BX3M8L83BBRW",
-      "title": "Cyberpunk 2077",
+      "id": "xbox-9P33VJGVPHVP",
+      "title": "ARK: Survival Ascended",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47379.63407868131364914.bcaa868c-407e-42c2-baeb-48a3c9f29b54.89bb995b-b066-4a53-9fe4-0260ce07e894",
-      "originalPrice": 86986,
-      "salePrice": 26085,
-      "discountRate": 70,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BX3M8L83BBRW"
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
+      "originalPrice": 65236,
+      "salePrice": 16298,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P33VJGVPHVP"
     },
     {
       "id": "xbox-9NP1P1WFS0LB",
@@ -1709,16 +1699,6 @@ export const consoleDealSnapshot: {
       "salePrice": 28696,
       "discountRate": 67,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NP1P1WFS0LB"
-    },
-    {
-      "id": "xbox-9NGKMPB3S10P",
-      "title": "Forza Motorsport and Forza Horizon 5 Premium Add-Ons Bundle",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39261.13643991005139950.e849199a-ceb5-4c25-8ed1-91be53eb04f1.70933050-8a65-46bf-af3d-ad254b31e91e",
-      "originalPrice": 130485,
-      "salePrice": 45661,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NGKMPB3S10P"
     },
     {
       "id": "xbox-9P2N57MC619K",
@@ -1771,6 +1751,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NH8N0M7CWLN"
     },
     {
+      "id": "xbox-9NGKMPB3S10P",
+      "title": "Forza Motorsport and Forza Horizon 5 Premium Add-Ons Bundle",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39261.13643991005139950.e849199a-ceb5-4c25-8ed1-91be53eb04f1.70933050-8a65-46bf-af3d-ad254b31e91e",
+      "originalPrice": 130485,
+      "salePrice": 45661,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NGKMPB3S10P"
+    },
+    {
       "id": "xbox-9N423C013B1F",
       "title": "Forza Motorsport and Forza Horizon 5 Premium Editions Bundle",
       "platform": "Xbox",
@@ -1799,16 +1789,6 @@ export const consoleDealSnapshot: {
       "salePrice": 46386,
       "discountRate": 60,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1HX37NMJLT"
-    },
-    {
-      "id": "xbox-9PNSZ7GMWCQZ",
-      "title": "Forza Horizon 5: Hot Wheels",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39564.14337700501983954.bd1bedb1-636e-4cb5-9fb9-6bda5bd998e8.dbc769de-db5a-4dd9-9298-04874b1b40ff",
-      "originalPrice": 28985,
-      "salePrice": 11586,
-      "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PNSZ7GMWCQZ"
     },
     {
       "id": "xbox-9MTLKM2DJMZ2",
@@ -1841,16 +1821,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NDVK8QXM19W"
     },
     {
-      "id": "xbox-9MZDL6L34KF2",
-      "title": "Guilty Gear -Strive-",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.27922.13872214727680763.7401cf68-944c-4d38-9d71-4d4226492658.f804fdb8-d65e-4ab3-970d-8abfdca5118a",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MZDL6L34KF2"
-    },
-    {
       "id": "xbox-BVT51JDPC0NV",
       "title": "Resident Evil 2 Extra DLC Pack",
       "platform": "Xbox",
@@ -1869,6 +1839,16 @@ export const consoleDealSnapshot: {
       "salePrice": 50736,
       "discountRate": 50,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N7358JZPX1Z"
+    },
+    {
+      "id": "xbox-9P7D47DM69PZ",
+      "title": "DayZ Frostline",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.35266.14602275453099280.ddbc1e0c-3535-48cf-9667-1fc24dcdd30e.c3b095bb-a3c4-480f-9f8f-ca80cfe2dc48",
+      "originalPrice": 39136,
+      "salePrice": 19561,
+      "discountRate": 50,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7D47DM69PZ"
     },
     {
       "id": "xbox-9PNF0PJ21G3F",
@@ -1991,16 +1971,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N7MNF1QC3X4"
     },
     {
-      "id": "xbox-9N431PX143P8",
-      "title": "Forza Horizon 6 Standard Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.29856.14202278764680089.8e4c786a-0a1c-4737-a244-0bdfa34aab7b.64883cac-25a8-4715-a0dc-0dd42b0e5435",
-      "originalPrice": 101485,
-      "salePrice": 76111,
-      "discountRate": 25,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N431PX143P8"
-    },
-    {
       "id": "xbox-9N4XW3N02MNJ",
       "title": "Forza Horizon 6 Premium Edition",
       "platform": "Xbox",
@@ -2009,6 +1979,16 @@ export const consoleDealSnapshot: {
       "salePrice": 130485,
       "discountRate": 25,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N4XW3N02MNJ"
+    },
+    {
+      "id": "xbox-9N431PX143P8",
+      "title": "Forza Horizon 6 Standard Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.29856.14202278764680089.8e4c786a-0a1c-4737-a244-0bdfa34aab7b.64883cac-25a8-4715-a0dc-0dd42b0e5435",
+      "originalPrice": 101485,
+      "salePrice": 76111,
+      "discountRate": 25,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N431PX143P8"
     },
     {
       "id": "xbox-9MSTD1ZC25D7",
