@@ -6,7 +6,7 @@ export const consoleDealSnapshot: {
   playstation: GameDeal[]
   xbox: GameDeal[]
 } = {
-  "generatedAt": "2026-12-15T15:14:12.985Z",
+  "generatedAt": "2026-12-16T09:25:17.885Z",
   "playstation": [
     {
       "id": "ps-UP0082-CUSA27687_00-4584232154698924",
@@ -89,16 +89,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA05218_00-FHULTIM000000000"
     },
     {
-      "id": "ps-UP2047-CUSA01164_00-DIGISAINTSROW4NG",
-      "title": "Saints Row IV Re-Elected",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP2047/CUSA01164_00/nhM6vndQ0hzEwA6FKh99Kjq9ILNaQ8tm.png",
-      "originalPrice": 28985,
-      "salePrice": 4336,
-      "discountRate": 85,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-CUSA01164_00-DIGISAINTSROW4NG"
-    },
-    {
       "id": "ps-UP0001-CUSA04459_00-WDSGOLDEDSBUNDLE",
       "title": "Watch Dogs 1 + Watch Dogs 2 Gold Editions Bundle",
       "platform": "PlayStation",
@@ -107,6 +97,16 @@ export const consoleDealSnapshot: {
       "salePrice": 19561,
       "discountRate": 85,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA04459_00-WDSGOLDEDSBUNDLE"
+    },
+    {
+      "id": "ps-UP2047-CUSA01164_00-DIGISAINTSROW4NG",
+      "title": "Saints Row IV Re-Elected",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP2047/CUSA01164_00/nhM6vndQ0hzEwA6FKh99Kjq9ILNaQ8tm.png",
+      "originalPrice": 28985,
+      "salePrice": 4336,
+      "discountRate": 85,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-CUSA01164_00-DIGISAINTSROW4NG"
     },
     {
       "id": "ps-UP0001-CUSA05855_00-EDITIONDLXACE000",
@@ -229,16 +229,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA14405_00-TGTGLD0000000000"
     },
     {
-      "id": "ps-UP4064-CUSA44318_00-BLASPHEMOUS1AND2",
-      "title": "Blasphemous + Blasphemous 2 Bundle",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/0410/40296da4ea5d7340884d420841f3715c66f61cebe0b77947.png",
-      "originalPrice": 65236,
-      "salePrice": 13036,
-      "discountRate": 80,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP4064-CUSA44318_00-BLASPHEMOUS1AND2"
-    },
-    {
       "id": "ps-UP0082-CUSA08283_00-PROM0000COMPLETE",
       "title": "Life is Strange 2 Complete Season",
       "platform": "PlayStation",
@@ -247,6 +237,16 @@ export const consoleDealSnapshot: {
       "salePrice": 9251,
       "discountRate": 80,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA08283_00-PROM0000COMPLETE"
+    },
+    {
+      "id": "ps-UP0001-CUSA14405_00-TGTDLXEDITION000",
+      "title": "Tom Clancy's Ghost Recon Breakpoint Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202109/0712/PBl8MRpxqYhzALKQe2sfOFp7.png",
+      "originalPrice": 101485,
+      "salePrice": 20286,
+      "discountRate": 80,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA14405_00-TGTDLXEDITION000"
     },
     {
       "id": "ps-UP0102-PPSA07411_00-RE4RMAINGAME0000",
@@ -289,16 +289,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA09790_00-DBFLEGENDARYED00"
     },
     {
-      "id": "ps-UP0700-PPSA10738_00-LITTLENIGHTMARES",
-      "title": "Little Nightmares Enhanced Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0619/7f642e38bf8bdba7c6f6a91895f4d1d9e0e5c6f000faf749.png",
-      "originalPrice": 28985,
-      "salePrice": 7236,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA10738_00-LITTLENIGHTMARES"
-    },
-    {
       "id": "ps-UP4321-PPSA07064_00-0068820881444019",
       "title": "Lords of the Fallen Deluxe Edition",
       "platform": "PlayStation",
@@ -309,14 +299,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP4321-PPSA07064_00-0068820881444019"
     },
     {
-      "id": "ps-UP2047-PPSA03098_00-DI20EXP0PS50SIEA",
-      "title": "DEAD ISLAND 2 EXPANSION PASS",
+      "id": "ps-UP0700-PPSA10738_00-LITTLENIGHTMARES",
+      "title": "Little Nightmares Enhanced Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1118/mvGLlUQhWcov3KwbpBPEptN3.png",
-      "originalPrice": 23186,
-      "salePrice": 5786,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0619/7f642e38bf8bdba7c6f6a91895f4d1d9e0e5c6f000faf749.png",
+      "originalPrice": 28985,
+      "salePrice": 7236,
       "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI20EXP0PS50SIEA"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA10738_00-LITTLENIGHTMARES"
     },
     {
       "id": "ps-UP0102-CUSA11513_00-AAT123FULLGAME00",
@@ -329,14 +319,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-CUSA11513_00-AAT123FULLGAME00"
     },
     {
-      "id": "ps-UP0006-CUSA04027_00-TITANFALL2RSPWN1",
-      "title": "Titanfall® 2 Standard Edition",
+      "id": "ps-UP2047-PPSA03098_00-DI20EXP0PS50SIEA",
+      "title": "DEAD ISLAND 2 EXPANSION PASS",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP0006/CUSA04027_00/w0dE1GRXBbdILiQd4eEw2zJrVk5fmJWM.png",
-      "originalPrice": 28985,
-      "salePrice": 7236,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1118/mvGLlUQhWcov3KwbpBPEptN3.png",
+      "originalPrice": 23186,
+      "salePrice": 5786,
       "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0006-CUSA04027_00-TITANFALL2RSPWN1"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI20EXP0PS50SIEA"
     },
     {
       "id": "ps-UP0177-PPSA17597_00-DDXEDITION000000",
@@ -349,6 +339,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0177-PPSA17597_00-DDXEDITION000000"
     },
     {
+      "id": "ps-UP0006-CUSA04027_00-TITANFALL2RSPWN1",
+      "title": "Titanfall® 2 Standard Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP0006/CUSA04027_00/w0dE1GRXBbdILiQd4eEw2zJrVk5fmJWM.png",
+      "originalPrice": 28985,
+      "salePrice": 7236,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0006-CUSA04027_00-TITANFALL2RSPWN1"
+    },
+    {
       "id": "ps-UP0097-PPSA35090_00-HNREMASTERED0000",
       "title": "Hello Neighbor",
       "platform": "PlayStation",
@@ -357,6 +357,16 @@ export const consoleDealSnapshot: {
       "salePrice": 10861,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0097-PPSA35090_00-HNREMASTERED0000"
+    },
+    {
+      "id": "ps-UP0001-CUSA15717_00-FARCRY3456BUNDLE",
+      "title": "FAR CRY ANTHOLOGY BUNDLE",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1419/sj7H2Xu61ieZeQB8oYlkzW7v.png",
+      "originalPrice": 217486,
+      "salePrice": 54361,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA15717_00-FARCRY3456BUNDLE"
     },
     {
       "id": "ps-UP0177-CUSA00363_00-AIGOTYBUNDLE4PS4",
@@ -379,16 +389,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-CUSA07713_00-ICEBORNME0000000"
     },
     {
-      "id": "ps-UP0001-CUSA15717_00-FARCRY3456BUNDLE",
-      "title": "FAR CRY ANTHOLOGY BUNDLE",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202110/1419/sj7H2Xu61ieZeQB8oYlkzW7v.png",
-      "originalPrice": 217486,
-      "salePrice": 54361,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA15717_00-FARCRY3456BUNDLE"
-    },
-    {
       "id": "ps-UP2165-PPSA05317_00-1173579898314038",
       "title": "The Texas Chain Saw Massacre",
       "platform": "PlayStation",
@@ -407,6 +407,26 @@ export const consoleDealSnapshot: {
       "salePrice": 12673,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP2982-PPSA30658_00-TLDRKFULLGAMEPS5"
+    },
+    {
+      "id": "ps-UP0001-PPSA01491_00-EDITIONYEAR20000",
+      "title": "Assassin's Creed Valhalla - Ragnarök Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2206/TEWtiC5LVtpSL7fEGQhGCOEu.png",
+      "originalPrice": 144986,
+      "salePrice": 36236,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-PPSA01491_00-EDITIONYEAR20000"
+    },
+    {
+      "id": "ps-UP0102-CUSA08216_00-DMC5PVERBUNDLE02",
+      "title": "Devil May Cry 5 Deluxe + Vergil",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3012/TDnes9TlSnHVFG2ueothnDne.png",
+      "originalPrice": 57986,
+      "salePrice": 14486,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-CUSA08216_00-DMC5PVERBUNDLE02"
     },
     {
       "id": "ps-UP2047-PPSA21915_00-UNDCHMPEDITIONNA",
@@ -489,6 +509,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0177-PPSA06888_00-ORIONDX000000000"
     },
     {
+      "id": "ps-UP4664-PPSA02967_00-DRGULTIMATEPS5US",
+      "title": "Deep Rock Galactic - Ultimate Edition PS4 & PS5",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2310/ua0kFLpQKoJPg78Z8qlu1bZj.png",
+      "originalPrice": 79736,
+      "salePrice": 23910,
+      "discountRate": 70,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP4664-PPSA02967_00-DRGULTIMATEPS5US"
+    },
+    {
       "id": "ps-UP9000-CUSA11456_00-GHOSTDIRECTORPS4",
       "title": "Ghost of Tsushima DIRECTOR’S CUT",
       "platform": "PlayStation",
@@ -509,16 +539,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA26571_00-TCMYEAR3PASS2025"
     },
     {
-      "id": "ps-UP0001-CUSA26571_00-TCMYEAR1PASS2023",
-      "title": "The Crew Motorfest | Year 1 Pass",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2121/e54f502c99bfe3f7b9cfdee64b6fa4c36e2c583d4915e571.png",
-      "originalPrice": 43486,
-      "salePrice": 14341,
-      "discountRate": 67,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA26571_00-TCMYEAR1PASS2023"
-    },
-    {
       "id": "ps-UP0102-PPSA01556_00-RE7VILLAGECOMPGE",
       "title": "Resident Evil 7 Gold Edition & Village Gold Edition PS4 & PS5",
       "platform": "PlayStation",
@@ -527,6 +547,16 @@ export const consoleDealSnapshot: {
       "salePrice": 28696,
       "discountRate": 67,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA01556_00-RE7VILLAGECOMPGE"
+    },
+    {
+      "id": "ps-UP0001-CUSA26571_00-TCMYEAR1PASS2023",
+      "title": "The Crew Motorfest | Year 1 Pass",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/2121/e54f502c99bfe3f7b9cfdee64b6fa4c36e2c583d4915e571.png",
+      "originalPrice": 43486,
+      "salePrice": 14341,
+      "discountRate": 67,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA26571_00-TCMYEAR1PASS2023"
     },
     {
       "id": "ps-UP9000-CUSA24769_00-GT7STD0000000PS4",
@@ -589,16 +619,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-CUSA02412_00-NARUTOUNS4000000"
     },
     {
-      "id": "ps-UP0102-PPSA04400_00-BH70000000000001",
-      "title": "RESIDENT EVIL 7 biohazard",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
-      "originalPrice": 28985,
-      "salePrice": 11586,
-      "discountRate": 60,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA04400_00-BH70000000000001"
-    },
-    {
       "id": "ps-UP0102-PPSA18259_00-DEADRISING000001",
       "title": "Dead Rising Deluxe Remaster",
       "platform": "PlayStation",
@@ -607,6 +627,16 @@ export const consoleDealSnapshot: {
       "salePrice": 28985,
       "discountRate": 60,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA18259_00-DEADRISING000001"
+    },
+    {
+      "id": "ps-UP0102-PPSA04400_00-BH70000000000001",
+      "title": "RESIDENT EVIL 7 biohazard",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0207/V6IViuKogBMRtajqjnYrcj0e.png",
+      "originalPrice": 28985,
+      "salePrice": 11586,
+      "discountRate": 60,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA04400_00-BH70000000000001"
     },
     {
       "id": "ps-EP2566-PPSA23770_00-REMATCHULTIMATE0",
@@ -629,16 +659,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/JP0177-PPSA30223_00-MAINGAME00000000"
     },
     {
-      "id": "ps-UP3501-CUSA08661_00-HUNTINGPROBUNDLE",
-      "title": "theHunter: Call of the Wild™ - Hunting Pro Bundle",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0412/4f50a880de2b41af5fabf73290241f158befd6bf7a907a17.png",
-      "originalPrice": 94235,
-      "salePrice": 37686,
-      "discountRate": 60,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-HUNTINGPROBUNDLE"
-    },
-    {
       "id": "ps-EP6764-PPSA27582_00-0630776202841609",
       "title": "Rooftops & Alleys: The Parkour Game",
       "platform": "PlayStation",
@@ -647,6 +667,16 @@ export const consoleDealSnapshot: {
       "salePrice": 14486,
       "discountRate": 60,
       "dealUrl": "https://store.playstation.com/en-us/product/EP6764-PPSA27582_00-0630776202841609"
+    },
+    {
+      "id": "ps-UP3501-CUSA08661_00-HUNTINGPROBUNDLE",
+      "title": "theHunter: Call of the Wild™ - Hunting Pro Bundle",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202511/0412/4f50a880de2b41af5fabf73290241f158befd6bf7a907a17.png",
+      "originalPrice": 94235,
+      "salePrice": 37686,
+      "discountRate": 60,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-HUNTINGPROBUNDLE"
     },
     {
       "id": "ps-UP0082-CUSA18774_00-0000000000000000",
@@ -799,16 +829,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-THCOTWSAVANNADLC"
     },
     {
-      "id": "ps-UP3501-CUSA08661_00-THCOTWNEWENGMOUN",
-      "title": "theHunter: Call of the Wild™ - New England Mountains",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/2210/cOe3GXLhK7kva2sb1EGWqvfl.png",
-      "originalPrice": 11586,
-      "salePrice": 5206,
-      "discountRate": 55,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-THCOTWNEWENGMOUN"
-    },
-    {
       "id": "ps-UP0006-PPSA34015_00-27ULTIMATEBUNDLE",
       "title": "EA SPORTS FC™ 27 Ultimate Edition PS4 & PS5",
       "platform": "PlayStation",
@@ -929,16 +949,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA08344_00-DETROIT000000001"
     },
     {
-      "id": "ps-UP3501-CUSA08661_00-WORLDTOURRESERVE",
-      "title": "theHunter: Call of the Wild™ - World Tour Reserve Bundle",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1911/c5240055476b582d3bd877791f6204170a5be2eb73758c8e.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-WORLDTOURRESERVE"
-    },
-    {
       "id": "ps-UP1456-PPSA28723_00-NASCAR25BASEGAME",
       "title": "NASCAR 25",
       "platform": "PlayStation",
@@ -947,6 +957,16 @@ export const consoleDealSnapshot: {
       "salePrice": 28985,
       "discountRate": 50,
       "dealUrl": "https://store.playstation.com/en-us/product/UP1456-PPSA28723_00-NASCAR25BASEGAME"
+    },
+    {
+      "id": "ps-UP3501-CUSA08661_00-WORLDTOURRESERVE",
+      "title": "theHunter: Call of the Wild™ - World Tour Reserve Bundle",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1911/c5240055476b582d3bd877791f6204170a5be2eb73758c8e.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP3501-CUSA08661_00-WORLDTOURRESERVE"
     },
     {
       "id": "ps-UP9000-CUSA00900_00-BLOODBORNECOMPLE",
@@ -1119,14 +1139,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/JP0082-PPSA21783_00-FFTACTICS0000000"
     },
     {
-      "id": "ps-JP0106-PPSA32802_00-CRIBATTFFF000020",
-      "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
+      "id": "ps-JP0576-PPSA19359_00-PS5FFCOTWS3NEWED",
+      "title": "FATAL FURY: City of the Wolves - Revenge Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0907/5d0a671d665608f495779fb0ee4113b8c1c7146835a5d9f4.png",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2802/262af1cf70b8080041a1f60ff3269f6955e22790e6b3b4ce.png",
       "originalPrice": 72486,
       "salePrice": 43486,
       "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP0106-PPSA32802_00-CRIBATTFFF000020"
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0576-PPSA19359_00-PS5FFCOTWS3NEWED"
     },
     {
       "id": "ps-JP0128-PPSA32236_00-TOKYOXTREMERACER",
@@ -1139,14 +1159,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/JP0128-PPSA32236_00-TOKYOXTREMERACER"
     },
     {
-      "id": "ps-JP0576-PPSA19359_00-PS5FFCOTWS3NEWED",
-      "title": "FATAL FURY: City of the Wolves - Revenge Edition",
+      "id": "ps-JP0106-PPSA32802_00-CRIBATTFFF000020",
+      "title": "FATAL FRAME II: Crimson Butterfly REMAKE",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/2802/262af1cf70b8080041a1f60ff3269f6955e22790e6b3b4ce.png",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/0907/5d0a671d665608f495779fb0ee4113b8c1c7146835a5d9f4.png",
       "originalPrice": 72486,
       "salePrice": 43486,
       "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP0576-PPSA19359_00-PS5FFCOTWS3NEWED"
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0106-PPSA32802_00-CRIBATTFFF000020"
     },
     {
       "id": "ps-EB0236-PPSA28336_00-0690310410439955",
@@ -1267,16 +1287,6 @@ export const consoleDealSnapshot: {
       "salePrice": 47111,
       "discountRate": 35,
       "dealUrl": "https://store.playstation.com/en-us/product/EP5347-PPSA34805_00-0714453594173286"
-    },
-    {
-      "id": "ps-UP0102-PPSA02632_00-SF6000000000Y2UP",
-      "title": "Street Fighter™ 6 - Year 2 Ultimate Pass",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202605/2906/0b5cac40a5e1735423d0298fd26a32cd908b391ea9467615.png",
-      "originalPrice": 72486,
-      "salePrice": 47111,
-      "discountRate": 35,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02632_00-SF6000000000Y2UP"
     },
     {
       "id": "ps-UP0102-PPSA02530_00-PRAGMATA00000000",
@@ -1497,16 +1507,6 @@ export const consoleDealSnapshot: {
       "salePrice": 104385,
       "discountRate": 20,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA27836_00-0000000000000003"
-    },
-    {
-      "id": "ps-UP0102-PPSA30803_00-REREQUIEMDLC0002",
-      "title": "Resident Evil Requiem - Deluxe Kit",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202602/0305/05cfd9ef3ee62b02f59cce3eec62da19de185b508de13797.png",
-      "originalPrice": 21736,
-      "salePrice": 17386,
-      "discountRate": 20,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA30803_00-REREQUIEMDLC0002"
     }
   ],
   "xbox": [
@@ -1974,7 +1974,7 @@ export const consoleDealSnapshot: {
       "id": "xbox-9NKV34XDW014",
       "title": "Palworld",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.49778.13654268679289325.ececb946-5639-4e77-b347-9d188d4e7e02.9102215b-349a-4f6d-b9a3-2c14908481f1",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
       "originalPrice": 43486,
       "salePrice": 30435,
       "discountRate": 30,
