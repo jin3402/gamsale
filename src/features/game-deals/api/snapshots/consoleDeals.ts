@@ -6,7 +6,7 @@ export const consoleDealSnapshot: {
   playstation: GameDeal[]
   xbox: GameDeal[]
 } = {
-  "generatedAt": "2026-12-17T01:42:11.088Z",
+  "generatedAt": "2026-12-18T00:08:01.271Z",
   "playstation": [
     {
       "id": "ps-UP0082-CUSA27687_00-4584232154698924",
@@ -39,16 +39,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI2MAINSIEAPS500"
     },
     {
-      "id": "ps-UP2047-PPSA02873_00-SRTTRPS5SIEA0000",
-      "title": "Saints Row: The Third Remastered",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1110/OwxZcWTSQshQNCS8n3M1dm25.png",
-      "originalPrice": 43486,
-      "salePrice": 4336,
-      "discountRate": 90,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA02873_00-SRTTRPS5SIEA0000"
-    },
-    {
       "id": "ps-UP2047-PPSA03098_00-DISAGA000000SIEA",
       "title": "Dead Island - Series Bundle",
       "platform": "PlayStation",
@@ -57,6 +47,16 @@ export const consoleDealSnapshot: {
       "salePrice": 13036,
       "discountRate": 90,
       "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DISAGA000000SIEA"
+    },
+    {
+      "id": "ps-UP2047-PPSA02873_00-SRTTRPS5SIEA0000",
+      "title": "Saints Row: The Third Remastered",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1110/OwxZcWTSQshQNCS8n3M1dm25.png",
+      "originalPrice": 43486,
+      "salePrice": 4336,
+      "discountRate": 90,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA02873_00-SRTTRPS5SIEA0000"
     },
     {
       "id": "ps-UP1018-CUSA09878_00-SHOWTIME00000000",
@@ -99,16 +99,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA04459_00-WDSGOLDEDSBUNDLE"
     },
     {
-      "id": "ps-UP2047-CUSA01164_00-DIGISAINTSROW4NG",
-      "title": "Saints Row IV Re-Elected",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP2047/CUSA01164_00/nhM6vndQ0hzEwA6FKh99Kjq9ILNaQ8tm.png",
-      "originalPrice": 28985,
-      "salePrice": 4336,
-      "discountRate": 85,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-CUSA01164_00-DIGISAINTSROW4NG"
-    },
-    {
       "id": "ps-UP0001-CUSA05855_00-EDITIONDLXACE000",
       "title": "Assassin's Creed Origins - Deluxe Edition",
       "platform": "PlayStation",
@@ -119,6 +109,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA05855_00-EDITIONDLXACE000"
     },
     {
+      "id": "ps-UP2047-CUSA01164_00-DIGISAINTSROW4NG",
+      "title": "Saints Row IV Re-Elected",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP2047/CUSA01164_00/nhM6vndQ0hzEwA6FKh99Kjq9ILNaQ8tm.png",
+      "originalPrice": 28985,
+      "salePrice": 4336,
+      "discountRate": 85,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-CUSA01164_00-DIGISAINTSROW4NG"
+    },
+    {
       "id": "ps-UP0082-CUSA09254_00-JC4RELOADED00000",
       "title": "Just Cause 4: Reloaded",
       "platform": "PlayStation",
@@ -127,6 +127,36 @@ export const consoleDealSnapshot: {
       "salePrice": 8686,
       "discountRate": 85,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA09254_00-JC4RELOADED00000"
+    },
+    {
+      "id": "ps-UP0001-CUSA04459_00-WD2DELUXEEDITION",
+      "title": "Watch Dogs 2 - Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/cdn/UP0001/CUSA04459_00/hQUWgwBAAZgkcOBMYvLXVcgk3BBm6PT8.png",
+      "originalPrice": 86986,
+      "salePrice": 13036,
+      "discountRate": 85,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0001-CUSA04459_00-WD2DELUXEEDITION"
+    },
+    {
+      "id": "ps-UP0082-CUSA09254_00-JC4GOLDNEW000000",
+      "title": "Just Cause 4 - Gold Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/img/cfn/11307qGmqy1ZvihqcOEioHrr9SL8Ds4sXtIS65WTgyCnjI748HEhb4m6V2CfthjRPGxgbS4pd7f0qSX7dx_NfckIq0kytz4t.png",
+      "originalPrice": 86986,
+      "salePrice": 13036,
+      "discountRate": 85,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA09254_00-JC4GOLDNEW000000"
+    },
+    {
+      "id": "ps-UP0102-PPSA08033_00-SBSET00000000000",
+      "title": "Monster Hunter Rise + Sunbreak",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202304/1304/60641aa29bb861e3e5df9819ccf03bac7acc996c1c99e4b5.png",
+      "originalPrice": 86986,
+      "salePrice": 13906,
+      "discountRate": 84,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA08033_00-SBSET00000000000"
     },
     {
       "id": "ps-UP1001-CUSA13050_00-BIO2REMASTERED00",
@@ -299,16 +329,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA09790_00-DBFLEGENDARYED00"
     },
     {
-      "id": "ps-UP0700-PPSA10738_00-LITTLENIGHTMARES",
-      "title": "Little Nightmares Enhanced Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0619/7f642e38bf8bdba7c6f6a91895f4d1d9e0e5c6f000faf749.png",
-      "originalPrice": 28985,
-      "salePrice": 7236,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA10738_00-LITTLENIGHTMARES"
-    },
-    {
       "id": "ps-UP0102-CUSA11513_00-AAT123FULLGAME00",
       "title": "Phoenix Wright: Ace Attorney Trilogy",
       "platform": "PlayStation",
@@ -319,14 +339,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-CUSA11513_00-AAT123FULLGAME00"
     },
     {
-      "id": "ps-UP2047-PPSA03098_00-DI20EXP0PS50SIEA",
-      "title": "DEAD ISLAND 2 EXPANSION PASS",
+      "id": "ps-UP0700-PPSA10738_00-LITTLENIGHTMARES",
+      "title": "Little Nightmares Enhanced Edition",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1118/mvGLlUQhWcov3KwbpBPEptN3.png",
-      "originalPrice": 23186,
-      "salePrice": 5786,
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0619/7f642e38bf8bdba7c6f6a91895f4d1d9e0e5c6f000faf749.png",
+      "originalPrice": 28985,
+      "salePrice": 7236,
       "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI20EXP0PS50SIEA"
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0700-PPSA10738_00-LITTLENIGHTMARES"
     },
     {
       "id": "ps-UP0177-PPSA17597_00-DDXEDITION000000",
@@ -337,6 +357,16 @@ export const consoleDealSnapshot: {
       "salePrice": 21736,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0177-PPSA17597_00-DDXEDITION000000"
+    },
+    {
+      "id": "ps-UP2047-PPSA03098_00-DI20EXP0PS50SIEA",
+      "title": "DEAD ISLAND 2 EXPANSION PASS",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1118/mvGLlUQhWcov3KwbpBPEptN3.png",
+      "originalPrice": 23186,
+      "salePrice": 5786,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2047-PPSA03098_00-DI20EXP0PS50SIEA"
     },
     {
       "id": "ps-UP0006-CUSA04027_00-TITANFALL2RSPWN1",
@@ -399,16 +429,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP2165-PPSA05317_00-1173579898314038"
     },
     {
-      "id": "ps-UP2982-PPSA30658_00-TLDRKFULLGAMEPS5",
-      "title": "The Long Dark PS4 & PS5",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/3019/745a10e0cce7d70b2c5e87343e41f9a82402094d882ec9b3.png",
-      "originalPrice": 50736,
-      "salePrice": 12673,
-      "discountRate": 75,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP2982-PPSA30658_00-TLDRKFULLGAMEPS5"
-    },
-    {
       "id": "ps-UP0001-PPSA01491_00-EDITIONYEAR20000",
       "title": "Assassin's Creed Valhalla - Ragnarök Edition",
       "platform": "PlayStation",
@@ -417,6 +437,16 @@ export const consoleDealSnapshot: {
       "salePrice": 36236,
       "discountRate": 75,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0001-PPSA01491_00-EDITIONYEAR20000"
+    },
+    {
+      "id": "ps-UP2982-PPSA30658_00-TLDRKFULLGAMEPS5",
+      "title": "The Long Dark PS4 & PS5",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202303/3019/745a10e0cce7d70b2c5e87343e41f9a82402094d882ec9b3.png",
+      "originalPrice": 50736,
+      "salePrice": 12673,
+      "discountRate": 75,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP2982-PPSA30658_00-TLDRKFULLGAMEPS5"
     },
     {
       "id": "ps-UP0102-CUSA08216_00-DMC5PVERBUNDLE02",
@@ -507,16 +537,6 @@ export const consoleDealSnapshot: {
       "salePrice": 30435,
       "discountRate": 70,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0177-PPSA06888_00-ORIONDX000000000"
-    },
-    {
-      "id": "ps-UP4664-PPSA02967_00-DRGULTIMATEPS5US",
-      "title": "Deep Rock Galactic - Ultimate Edition PS4 & PS5",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202111/2310/ua0kFLpQKoJPg78Z8qlu1bZj.png",
-      "originalPrice": 79736,
-      "salePrice": 23910,
-      "discountRate": 70,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP4664-PPSA02967_00-DRGULTIMATEPS5US"
     },
     {
       "id": "ps-UP9000-CUSA11456_00-GHOSTDIRECTORPS4",
@@ -739,16 +759,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP8448-PPSA34032_00-0232861597218634"
     },
     {
-      "id": "ps-EP5609-PPSA28116_00-0721213427652178",
-      "title": "Clue",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/0822/8991a8bfe982542c8f46fb1c1bee56b20afb56527c42549e.png",
-      "originalPrice": 28985,
-      "salePrice": 11586,
-      "discountRate": 60,
-      "dealUrl": "https://store.playstation.com/en-us/product/EP5609-PPSA28116_00-0721213427652178"
-    },
-    {
       "id": "ps-UP9000-PPSA01317_00-GT7STD0000000PS5",
       "title": "Gran Turismo® 7",
       "platform": "PlayStation",
@@ -859,16 +869,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/EP0006-PPSA23566_00-ULTIMATEEDITION0"
     },
     {
-      "id": "ps-JP9200-PPSA24487_00-MARBUNDLE0000001",
-      "title": "Marathon",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0221/afce474c4f4d3c5f4f601bf158f8981cd3b9f812c6e6a53a.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP9200-PPSA24487_00-MARBUNDLE0000001"
-    },
-    {
       "id": "ps-UP9000-PPSA03016_00-MSM2DDE000000000",
       "title": "Marvel’s Spider-Man 2 Digital Deluxe Edition",
       "platform": "PlayStation",
@@ -879,16 +879,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA03016_00-MSM2DDE000000000"
     },
     {
-      "id": "ps-UP0102-PPSA02632_00-SF600000STANDARD",
-      "title": "Street Fighter™ 6",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1407/XFU0aPBvtm3W2od1ZvhByAOv.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02632_00-SF600000STANDARD"
-    },
-    {
       "id": "ps-JP0177-PPSA08804_00-DDXEDITION000000",
       "title": "Sonic Racing: CrossWorlds Digital Deluxe Edition PS4 & PS5",
       "platform": "PlayStation",
@@ -897,6 +887,16 @@ export const consoleDealSnapshot: {
       "salePrice": 43486,
       "discountRate": 50,
       "dealUrl": "https://store.playstation.com/en-us/product/JP0177-PPSA08804_00-DDXEDITION000000"
+    },
+    {
+      "id": "ps-UP0102-PPSA02632_00-SF600000STANDARD",
+      "title": "Street Fighter™ 6",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202211/1407/XFU0aPBvtm3W2od1ZvhByAOv.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02632_00-SF600000STANDARD"
     },
     {
       "id": "ps-UP9000-PPSA01473_00-RIFTDIGITALDELUX",
@@ -999,16 +999,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-CUSA08034_00-SOTC0000000000US"
     },
     {
-      "id": "ps-UP0082-CUSA18600_00-0000000000000000",
-      "title": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1617/ztkfmNFcuZBBkwsLUelKzgqW.png",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA18600_00-0000000000000000"
-    },
-    {
       "id": "ps-UP1456-PPSA28723_00-NASCAR25GOLDEDIT",
       "title": "NASCAR 25 Gold Edition",
       "platform": "PlayStation",
@@ -1017,6 +1007,16 @@ export const consoleDealSnapshot: {
       "salePrice": 36236,
       "discountRate": 50,
       "dealUrl": "https://store.playstation.com/en-us/product/UP1456-PPSA28723_00-NASCAR25GOLDEDIT"
+    },
+    {
+      "id": "ps-UP0082-CUSA18600_00-0000000000000000",
+      "title": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1617/ztkfmNFcuZBBkwsLUelKzgqW.png",
+      "originalPrice": 57986,
+      "salePrice": 28985,
+      "discountRate": 50,
+      "dealUrl": "https://store.playstation.com/en-us/product/UP0082-CUSA18600_00-0000000000000000"
     },
     {
       "id": "ps-UP0700-CUSA02412_00-NARUTOUNS4DLC010",
@@ -1109,6 +1109,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP6131-PPSA20082_00-0273376769559459"
     },
     {
+      "id": "ps-JP0102-PPSA26873_00-MHST300000DELUXE",
+      "title": "Monster Hunter Stories 3: Twisted Reflection Deluxe Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/1609/62c9579907144edad22ce0bfae8114a17602c43375bb0189.png",
+      "originalPrice": 130485,
+      "salePrice": 71761,
+      "discountRate": 45,
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0102-PPSA26873_00-MHST300000DELUXE"
+    },
+    {
       "id": "ps-UP0102-PPSA30803_00-REREQUIEM0000000",
       "title": "Resident Evil Requiem",
       "platform": "PlayStation",
@@ -1139,16 +1149,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/EB0236-PPSA28336_00-STALKER2UA000000"
     },
     {
-      "id": "ps-JP0082-PPSA21783_00-FFTACTICS0000000",
-      "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles [PS4 & PS5]",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1611/7e8bc06002666343f6f012ee4a2575b3b901d312b822f1ef.png",
-      "originalPrice": 72486,
-      "salePrice": 43486,
-      "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP0082-PPSA21783_00-FFTACTICS0000000"
-    },
-    {
       "id": "ps-JP0576-PPSA19359_00-PS5FFCOTWS3NEWED",
       "title": "FATAL FURY: City of the Wolves - Revenge Edition",
       "platform": "PlayStation",
@@ -1159,14 +1159,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/JP0576-PPSA19359_00-PS5FFCOTWS3NEWED"
     },
     {
-      "id": "ps-JP0128-PPSA32236_00-TOKYOXTREMERACER",
-      "title": "Tokyo Xtreme Racer",
+      "id": "ps-JP0082-PPSA21783_00-FFTACTICS0000000",
+      "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles [PS4 & PS5]",
       "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2405/f68470f70ea45ab399e08556e2b654592154dbb2c70e43e1.png",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202509/1611/7e8bc06002666343f6f012ee4a2575b3b901d312b822f1ef.png",
       "originalPrice": 72486,
       "salePrice": 43486,
       "discountRate": 40,
-      "dealUrl": "https://store.playstation.com/en-us/product/JP0128-PPSA32236_00-TOKYOXTREMERACER"
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0082-PPSA21783_00-FFTACTICS0000000"
     },
     {
       "id": "ps-JP0106-PPSA32802_00-CRIBATTFFF000020",
@@ -1177,6 +1177,16 @@ export const consoleDealSnapshot: {
       "salePrice": 43486,
       "discountRate": 40,
       "dealUrl": "https://store.playstation.com/en-us/product/JP0106-PPSA32802_00-CRIBATTFFF000020"
+    },
+    {
+      "id": "ps-JP0128-PPSA32236_00-TOKYOXTREMERACER",
+      "title": "Tokyo Xtreme Racer",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2405/f68470f70ea45ab399e08556e2b654592154dbb2c70e43e1.png",
+      "originalPrice": 72486,
+      "salePrice": 43486,
+      "discountRate": 40,
+      "dealUrl": "https://store.playstation.com/en-us/product/JP0128-PPSA32236_00-TOKYOXTREMERACER"
     },
     {
       "id": "ps-EB0236-PPSA28336_00-0690310410439955",
@@ -1287,16 +1297,6 @@ export const consoleDealSnapshot: {
       "salePrice": 28260,
       "discountRate": 35,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA02632_00-SF6000000000Y2CP"
-    },
-    {
-      "id": "ps-EP5347-PPSA34805_00-0714453594173286",
-      "title": "House Flipper Remastered Collection",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202512/0213/d5f7129aae8b7c73666b046da01c47c6b0bf7e09229cd798.png",
-      "originalPrice": 72486,
-      "salePrice": 47111,
-      "discountRate": 35,
-      "dealUrl": "https://store.playstation.com/en-us/product/EP5347-PPSA34805_00-0714453594173286"
     },
     {
       "id": "ps-UP0102-PPSA02530_00-PRAGMATA00000000",
@@ -1419,16 +1419,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://store.playstation.com/en-us/product/UP9000-PPSA01413_00-HELLDIVERS2SCE00"
     },
     {
-      "id": "ps-HP7588-PPSA28050_00-SET0100000000000",
-      "title": "Stupid Never Dies: Glorious Idiot Edition",
-      "platform": "PlayStation",
-      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2405/da5af01fd26dad991d01a19e4a0a019dd230d3be28f3c2b9.png",
-      "originalPrice": 86986,
-      "salePrice": 65236,
-      "discountRate": 25,
-      "dealUrl": "https://store.playstation.com/en-us/product/HP7588-PPSA28050_00-SET0100000000000"
-    },
-    {
       "id": "ps-UP0102-PPSA07862_00-COLLECTIONPACK00",
       "title": "Monster Hunter Wilds Cosmetic DLC Collection",
       "platform": "PlayStation",
@@ -1437,6 +1427,16 @@ export const consoleDealSnapshot: {
       "salePrice": 65236,
       "discountRate": 25,
       "dealUrl": "https://store.playstation.com/en-us/product/UP0102-PPSA07862_00-COLLECTIONPACK00"
+    },
+    {
+      "id": "ps-HP7588-PPSA28050_00-SET0100000000000",
+      "title": "Stupid Never Dies: Glorious Idiot Edition",
+      "platform": "PlayStation",
+      "thumbnailUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/2405/da5af01fd26dad991d01a19e4a0a019dd230d3be28f3c2b9.png",
+      "originalPrice": 86986,
+      "salePrice": 65236,
+      "discountRate": 25,
+      "dealUrl": "https://store.playstation.com/en-us/product/HP7588-PPSA28050_00-SET0100000000000"
     },
     {
       "id": "ps-UP0102-PPSA09663_00-DD2GAME000000000",
@@ -1531,36 +1531,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/CFQ7TTC0P85B"
     },
     {
-      "id": "xbox-CFQ7TTC0K5DJ",
-      "title": "Xbox Game Pass Essential",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://cms-assets.xboxservices.com/assets/7b/6a/7b6a63a0-af72-4a57-bbd8-8be9b3d8319e.jpg?n=Essential-Poster-720x1080.jpg",
-      "originalPrice": 14486,
-      "salePrice": 1450,
-      "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/CFQ7TTC0K5DJ"
-    },
-    {
-      "id": "xbox-9NLSQ26HM4X5",
-      "title": "LEGO® Star Wars™: The Skywalker Saga Galactic Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.30370.13701110362522514.83a450e3-15f7-4f27-9789-b3ba2e64144a.c77c8b39-70ed-4f4b-8eab-fa58d38359fb",
-      "originalPrice": 115985,
-      "salePrice": 11586,
-      "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NLSQ26HM4X5"
-    },
-    {
-      "id": "xbox-9PJRSMJ5PSD1",
-      "title": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.44507.14276796497039318.d693449b-3af3-430b-9a1d-70b1d96fbcbc.5b1138de-e1d5-4146-99ff-68aead44c7ad",
-      "originalPrice": 101485,
-      "salePrice": 10136,
-      "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJRSMJ5PSD1"
-    },
-    {
       "id": "xbox-9MW10GX140N1",
       "title": "Hogwarts Legacy: Digital Deluxe Edition",
       "platform": "Xbox",
@@ -1571,14 +1541,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MW10GX140N1"
     },
     {
-      "id": "xbox-9NRSBXFHS9WC",
-      "title": "Back 4 Blood: Ultimate Edition",
+      "id": "xbox-9P17KJLSCR59",
+      "title": "Choo-Choo Charles",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47474.14480124148444536.bd2f15db-ed11-4c8f-ba45-9fdcbf7a178b.1f432d39-17c0-4a27-8704-b060435e60f3",
-      "originalPrice": 144986,
-      "salePrice": 14486,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4025.14516378790724612.f256042b-eb37-4c1e-a7d4-7301394c0eca.0fb12b13-4d58-454b-a6b4-5d107d03734e",
+      "originalPrice": 28985,
+      "salePrice": 2886,
       "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NRSBXFHS9WC"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P17KJLSCR59"
     },
     {
       "id": "xbox-BNDZ00KQ76JJ",
@@ -1591,14 +1561,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/BNDZ00KQ76JJ"
     },
     {
-      "id": "xbox-9PG7MTR0MVP9",
-      "title": "Tomb Raider: Definitive Survivor Trilogy",
+      "id": "xbox-BNQQ3WVBNZCQ",
+      "title": "Shadow of the Tomb Raider Definitive Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.40343.14185716926418376.cff6ec1e-426b-4a67-9866-45d4aa31958e.b2a3d3a4-5758-44f8-8f8d-9daf96da8fa4",
-      "originalPrice": 72486,
-      "salePrice": 7236,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.23964.68112460555114547.f599eff6-c432-4510-af15-bfe339796812.955330ba-ec69-4007-a274-96058599d8f5",
+      "originalPrice": 57986,
+      "salePrice": 5786,
       "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PG7MTR0MVP9"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BNQQ3WVBNZCQ"
+    },
+    {
+      "id": "xbox-9NR0BF9693HC",
+      "title": "XEL - Complete Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.30824.13764140948645494.f040a81e-7f27-4032-b920-b0e652de497e.6661bf4f-74a8-44c7-b69a-dd6bf574ee8b",
+      "originalPrice": 31885,
+      "salePrice": 3176,
+      "discountRate": 90,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NR0BF9693HC"
     },
     {
       "id": "xbox-BQXTS0SX4W0N",
@@ -1611,14 +1591,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/BQXTS0SX4W0N"
     },
     {
-      "id": "xbox-BNQQ3WVBNZCQ",
-      "title": "Shadow of the Tomb Raider Definitive Edition",
+      "id": "xbox-9NRSBXFHS9WC",
+      "title": "Back 4 Blood: Ultimate Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.23964.68112460555114547.f599eff6-c432-4510-af15-bfe339796812.955330ba-ec69-4007-a274-96058599d8f5",
-      "originalPrice": 57986,
-      "salePrice": 5786,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47474.14480124148444536.bd2f15db-ed11-4c8f-ba45-9fdcbf7a178b.1f432d39-17c0-4a27-8704-b060435e60f3",
+      "originalPrice": 144986,
+      "salePrice": 14486,
       "discountRate": 90,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BNQQ3WVBNZCQ"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NRSBXFHS9WC"
     },
     {
       "id": "xbox-C17GQF31D617",
@@ -1631,6 +1611,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/C17GQF31D617"
     },
     {
+      "id": "xbox-CFQ7TTC0K5DJ",
+      "title": "Xbox Game Pass Essential",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://cms-assets.xboxservices.com/assets/7b/6a/7b6a63a0-af72-4a57-bbd8-8be9b3d8319e.jpg?n=Essential-Poster-720x1080.jpg",
+      "originalPrice": 14486,
+      "salePrice": 1450,
+      "discountRate": 90,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/CFQ7TTC0K5DJ"
+    },
+    {
       "id": "xbox-9PG26DBX43L1",
       "title": "Mortal Kombat 11 Ultimate",
       "platform": "Xbox",
@@ -1641,16 +1631,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PG26DBX43L1"
     },
     {
-      "id": "xbox-9PGLL77C201J",
-      "title": "Marvel's Guardians of the Galaxy",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.65380.14183003051629257.3b865ad2-052d-4fc0-ad6a-2a83af20ce2d.3c9ed066-b31a-42e7-abf2-cd5a3f2c185f",
-      "originalPrice": 86986,
-      "salePrice": 13036,
-      "discountRate": 85,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PGLL77C201J"
-    },
-    {
       "id": "xbox-9P2D13NKC0W3",
       "title": "DIRT 5 Year One Edition",
       "platform": "Xbox",
@@ -1659,6 +1639,26 @@ export const consoleDealSnapshot: {
       "salePrice": 17386,
       "discountRate": 85,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P2D13NKC0W3"
+    },
+    {
+      "id": "xbox-9PJGM0T0827V",
+      "title": "DIRT 5",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.58389.14216887906907763.b5352caa-b411-460d-acb5-a427d0106d4b.66224440-0755-45e4-a4dd-f1d53b73db9e",
+      "originalPrice": 86986,
+      "salePrice": 13036,
+      "discountRate": 85,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJGM0T0827V"
+    },
+    {
+      "id": "xbox-BZ271JBBZ9DC",
+      "title": "RESIDENT EVIL 2 Deluxe Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.20549.63971194712892648.2292346f-d9ca-4a4a-b979-4d2ce30b77e4.22b8fe3b-7012-450c-bfa8-78140c2e4458",
+      "originalPrice": 72486,
+      "salePrice": 14486,
+      "discountRate": 80,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BZ271JBBZ9DC"
     },
     {
       "id": "xbox-9P5Z4530318L",
@@ -1681,54 +1681,54 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/BWMH951M3G3P"
     },
     {
-      "id": "xbox-BZ271JBBZ9DC",
-      "title": "RESIDENT EVIL 2 Deluxe Edition",
+      "id": "xbox-9NTX53L7BDCQ",
+      "title": "RACCOON CITY EDITION",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.20549.63971194712892648.2292346f-d9ca-4a4a-b979-4d2ce30b77e4.22b8fe3b-7012-450c-bfa8-78140c2e4458",
-      "originalPrice": 72486,
-      "salePrice": 14486,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.9797.14405741320549847.00fbf5fd-cb51-42c1-8a29-6a2b39117d74.c05cc065-828f-45ac-b7b0-36a4d0b1897f",
+      "originalPrice": 86986,
+      "salePrice": 17386,
       "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BZ271JBBZ9DC"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NTX53L7BDCQ"
     },
     {
-      "id": "xbox-9PC09KXKZS1B",
-      "title": "Remnant: From the Ashes - Complete Edition",
+      "id": "xbox-9P00SVGWDJCP",
+      "title": "Like a Dragon: Infinite Wealth",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.50613.14109086187158295.6fdb1cae-2ad0-4747-8084-1cb082e1d19b.d9cf7fdb-9cd6-43ac-bfa8-38f2de20cfcf",
-      "originalPrice": 72486,
-      "salePrice": 14486,
-      "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PC09KXKZS1B"
-    },
-    {
-      "id": "xbox-C4VHLVCM017T",
-      "title": "DRAGON BALL XENOVERSE 2 Deluxe Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.165.67436861878584280.4769056d-3614-4af0-912a-ea87e9f4ba5d.688d6553-cefc-49d1-bbda-d61c1c0bacf2",
-      "originalPrice": 57986,
-      "salePrice": 11586,
-      "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/C4VHLVCM017T"
-    },
-    {
-      "id": "xbox-9NZKLBVMJ3RF",
-      "title": "Remnant II® - Ultimate Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.24650.14474675390375516.7ceb4d01-01a8-4026-bcaf-8b762443bd4b.53e187e6-dc74-44c2-a76d-434336642f6b",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.52365.14465728597087432.6e0f939a-1434-4a25-b368-df8616b251aa.e89504d8-6e5f-456f-bbb3-64d1970f0f8f",
       "originalPrice": 101485,
       "salePrice": 20286,
       "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NZKLBVMJ3RF"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P00SVGWDJCP"
     },
     {
-      "id": "xbox-9NH019ZFFHTV",
-      "title": "Car Mechanic Simulator 2021",
+      "id": "xbox-9PGNGGWBX1NR",
+      "title": "Drake Hollow",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.25594.13635623008017579.c3c49040-6ffd-4834-b97d-bf656fa40ffa.6f72dec3-9baf-446e-ad85-70090db1f8c0",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4286.14182046685292468.b922ac4d-ae0d-403a-9b94-8d8143dc68ce.8c9ec9da-ef7c-4d40-ac3e-f2b0bf47791f",
       "originalPrice": 43486,
       "salePrice": 8686,
       "discountRate": 80,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NH019ZFFHTV"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PGNGGWBX1NR"
+    },
+    {
+      "id": "xbox-9NKHKBQJSSC3",
+      "title": "Clone Drone in the Danger Zone",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.50897.13656707570024266.6eb12281-8416-458c-8123-d1d704e3a0c1.87a46f2d-1c87-4b5c-a3e4-bc1381d4c581",
+      "originalPrice": 28985,
+      "salePrice": 5786,
+      "discountRate": 80,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NKHKBQJSSC3"
+    },
+    {
+      "id": "xbox-9PJN16LJZ41M",
+      "title": "Monster Hunter Rise + Sunbreak",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.22126.14283639805282814.7e14f5b2-0f43-4aaa-9ca9-456521aafe46.059a667f-2efe-4b5c-93a4-c834cb07fed7",
+      "originalPrice": 86986,
+      "salePrice": 17386,
+      "discountRate": 80,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJN16LJZ41M"
     },
     {
       "id": "xbox-9NSFGM8J6MBJ",
@@ -1741,74 +1741,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NSFGM8J6MBJ"
     },
     {
-      "id": "xbox-C2KDNLT2H7DM",
-      "title": "Gears 5",
+      "id": "xbox-9PC09KXKZS1B",
+      "title": "Remnant: From the Ashes - Complete Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.10933.65494054591008504.4eae27ba-1cfe-4af2-950a-4af81f8cd22a.b5b2909d-8884-48d0-b25a-68d6518c9b73",
-      "originalPrice": 43486,
-      "salePrice": 10861,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/C2KDNLT2H7DM"
-    },
-    {
-      "id": "xbox-9NBLGGH4PBBM",
-      "title": "Gears of War 4",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.11650.13510798887356280.235dc311-b50e-403c-af16-ceffcc2c2399.99b85445-285f-4bc9-a0ec-53e5c36b1ae3",
-      "originalPrice": 28985,
-      "salePrice": 7236,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NBLGGH4PBBM"
-    },
-    {
-      "id": "xbox-9P2N57MC619K",
-      "title": "Sea of Thieves: 2026 Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.29206.14554784103656548.069efce3-9249-4074-a169-183b727043f8.03688f8c-edc0-416b-bebb-9d98a01c25f5",
-      "originalPrice": 57986,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.50613.14109086187158295.6fdb1cae-2ad0-4747-8084-1cb082e1d19b.d9cf7fdb-9cd6-43ac-bfa8-38f2de20cfcf",
+      "originalPrice": 72486,
       "salePrice": 14486,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P2N57MC619K"
+      "discountRate": 80,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PC09KXKZS1B"
     },
     {
-      "id": "xbox-9P8PS6993LSL",
-      "title": "Gears of War: Reloaded",
+      "id": "xbox-9PG7MTR0MVP9",
+      "title": "Tomb Raider: Definitive Survivor Trilogy",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.55549.14083498106527717.baf556ff-4380-4b5b-9e66-afb4977d6535.ed9482e8-90c6-4198-952b-9a084078cb92",
-      "originalPrice": 57986,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.40343.14185716926418376.cff6ec1e-426b-4a67-9866-45d4aa31958e.b2a3d3a4-5758-44f8-8f8d-9daf96da8fa4",
+      "originalPrice": 72486,
       "salePrice": 14486,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P8PS6993LSL"
-    },
-    {
-      "id": "xbox-9NN3HCKW5TPC",
-      "title": "Gears Tactics",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.42707.13750744755532010.7748d323-597f-440a-94e4-9c030198efa6.6d597598-01ee-40de-b29f-0af453183462",
-      "originalPrice": 43486,
-      "salePrice": 10861,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NN3HCKW5TPC"
-    },
-    {
-      "id": "xbox-9P4KMR76PLLQ",
-      "title": "Gears 5 Game of the Year Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.9700.14591801423393397.e1044226-28d7-42f6-a357-7102f7d1a4b3.b11e46da-8c40-42d7-8a61-f98879101d4a",
-      "originalPrice": 65236,
-      "salePrice": 16298,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P4KMR76PLLQ"
-    },
-    {
-      "id": "xbox-9P33VJGVPHVP",
-      "title": "ARK: Survival Ascended",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
-      "originalPrice": 65236,
-      "salePrice": 16298,
-      "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P33VJGVPHVP"
+      "discountRate": 80,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PG7MTR0MVP9"
     },
     {
       "id": "xbox-9NFH3VCDSLM6",
@@ -1831,6 +1781,26 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N9PCZWHVP2L"
     },
     {
+      "id": "xbox-C2KDNLT2H7DM",
+      "title": "Gears 5",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.10933.65494054591008504.4eae27ba-1cfe-4af2-950a-4af81f8cd22a.b5b2909d-8884-48d0-b25a-68d6518c9b73",
+      "originalPrice": 43486,
+      "salePrice": 10861,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/C2KDNLT2H7DM"
+    },
+    {
+      "id": "xbox-9NBLGGH4PBBM",
+      "title": "Gears of War 4",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.11650.13510798887356280.235dc311-b50e-403c-af16-ceffcc2c2399.99b85445-285f-4bc9-a0ec-53e5c36b1ae3",
+      "originalPrice": 28985,
+      "salePrice": 7236,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NBLGGH4PBBM"
+    },
+    {
       "id": "xbox-9N2S04LGXXH4",
       "title": "Resident Evil Village",
       "platform": "Xbox",
@@ -1839,6 +1809,26 @@ export const consoleDealSnapshot: {
       "salePrice": 14486,
       "discountRate": 75,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N2S04LGXXH4"
+    },
+    {
+      "id": "xbox-9P2N57MC619K",
+      "title": "Sea of Thieves: 2026 Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.29206.14554784103656548.069efce3-9249-4074-a169-183b727043f8.03688f8c-edc0-416b-bebb-9d98a01c25f5",
+      "originalPrice": 57986,
+      "salePrice": 14486,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P2N57MC619K"
+    },
+    {
+      "id": "xbox-9NN3HCKW5TPC",
+      "title": "Gears Tactics",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.42707.13750744755532010.7748d323-597f-440a-94e4-9c030198efa6.6d597598-01ee-40de-b29f-0af453183462",
+      "originalPrice": 43486,
+      "salePrice": 10861,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NN3HCKW5TPC"
     },
     {
       "id": "xbox-9N8CD0XZKLP4",
@@ -1861,6 +1851,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P5MBBFF3RNT"
     },
     {
+      "id": "xbox-9P33VJGVPHVP",
+      "title": "ARK: Survival Ascended",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47381.14545480955348978.f72b621c-2a7f-403c-8bd4-126f7310ad33.c2cc3983-f689-401d-9deb-e46cb33271be",
+      "originalPrice": 65236,
+      "salePrice": 16298,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P33VJGVPHVP"
+    },
+    {
       "id": "xbox-9MWNNM41MB6D",
       "title": "Sea of Thieves: X Edition",
       "platform": "Xbox",
@@ -1871,24 +1871,54 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MWNNM41MB6D"
     },
     {
-      "id": "xbox-9NL4714VTLRS",
-      "title": "High On Life",
+      "id": "xbox-9P4KMR76PLLQ",
+      "title": "Gears 5 Game of the Year Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.24623.13714596773589453.b0e22fc5-f8b4-4b36-b12d-db5d42554c10.6f0900bc-34c9-486d-996b-89c8de1cc280",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.9700.14591801423393397.e1044226-28d7-42f6-a357-7102f7d1a4b3.b11e46da-8c40-42d7-8a61-f98879101d4a",
+      "originalPrice": 65236,
+      "salePrice": 16298,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P4KMR76PLLQ"
+    },
+    {
+      "id": "xbox-9NQGN8TGNT8P",
+      "title": "DEATH STRANDING DIRECTOR'S CUT",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.9944.13774354316070254.dbfd815f-aaf8-4e63-b069-bd514601d13b.d92d38cc-8bb2-48c7-a102-27445555cc76",
       "originalPrice": 57986,
       "salePrice": 14486,
       "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NL4714VTLRS"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NQGN8TGNT8P"
     },
     {
-      "id": "xbox-9N8Q6DRTG22H",
-      "title": "Little Nightmares Enhanced Edition",
+      "id": "xbox-9MSPCTN183CS",
+      "title": "Monster Hunter Rise + Sunbreak Deluxe",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.31931.13618644328730837.23923776-fca2-4648-ba91-379bbdb97ba6.ac5304a5-84a1-47b6-a41b-cc08bb3b9fda",
-      "originalPrice": 28985,
-      "salePrice": 7236,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.38159.13824091093280665.b04d7c4b-f948-49c3-83c8-1d789fef0273.a981d0e8-9617-4838-9db8-6dd4bf72530e",
+      "originalPrice": 101485,
+      "salePrice": 25360,
       "discountRate": 75,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N8Q6DRTG22H"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MSPCTN183CS"
+    },
+    {
+      "id": "xbox-9NM85GJ2TKBK",
+      "title": "Airplane Flight Simulator : EVO",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.10765.13692323384879038.2a829d58-711e-45e7-b9f0-eba800c69f92.25cf95a0-865d-4e2c-b55e-a1da08894329",
+      "originalPrice": 27535,
+      "salePrice": 6873,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NM85GJ2TKBK"
+    },
+    {
+      "id": "xbox-9N9DVRBQ6HWS",
+      "title": "Airplane Flight Simulator : Combat Zone",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.8794.13534184134134473.d6fdc866-eec6-47c2-b8db-7fe28aab032a.8125d153-d62a-458c-b6d0-fad85c367093",
+      "originalPrice": 27535,
+      "salePrice": 6873,
+      "discountRate": 75,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N9DVRBQ6HWS"
     },
     {
       "id": "xbox-9PCVN6LRVV13",
@@ -1941,6 +1971,26 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7RQ1QFFF8R"
     },
     {
+      "id": "xbox-9NDLQTPP1V76",
+      "title": "Atomfall Complete Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.60166.13612090325795535.a2639890-addd-42f7-8e00-dd2149602752.2ee12e98-5216-441a-ad20-8d5f0b0999e5",
+      "originalPrice": 130485,
+      "salePrice": 39150,
+      "discountRate": 70,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NDLQTPP1V76"
+    },
+    {
+      "id": "xbox-9NBLGGH68LSX",
+      "title": "Riptide GP: Renegade",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.56000.13510798886672787.b8bf7685-c260-447e-9378-4c9208d949b6.48d2508e-8ba7-4a09-b803-8d04301359fa",
+      "originalPrice": 14486,
+      "salePrice": 4336,
+      "discountRate": 70,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NBLGGH68LSX"
+    },
+    {
       "id": "xbox-BSMZH25V6V46",
       "title": "Human Fall Flat",
       "platform": "Xbox",
@@ -1961,16 +2011,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NP1P1WFS0LB"
     },
     {
-      "id": "xbox-9P1MLQ9QR8S8",
-      "title": "The Elder Scrolls Online: Deluxe Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.57985.14508755531047399.1b205e29-62e5-4b5e-b043-7e715476333b.2324acc1-08e3-40c6-bd21-35e243c83f64",
-      "originalPrice": 86986,
-      "salePrice": 28696,
-      "discountRate": 67,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1MLQ9QR8S8"
-    },
-    {
       "id": "xbox-9NQWB2KZBS1P",
       "title": "Resident Evil 7 Gold Edition & Village Gold Edition",
       "platform": "Xbox",
@@ -1981,64 +2021,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NQWB2KZBS1P"
     },
     {
-      "id": "xbox-9NC4DKG1XKDS",
-      "title": "Trailmakers: Ultimate Edition",
+      "id": "xbox-9P1MLQ9QR8S8",
+      "title": "The Elder Scrolls Online: Deluxe Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.27052.13575144198036883.8dd9b049-5e65-405e-b0cc-f085a36e2c66.1c1e5722-7802-4542-ba0b-5cd1c4a42eba",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.57985.14508755531047399.1b205e29-62e5-4b5e-b043-7e715476333b.2324acc1-08e3-40c6-bd21-35e243c83f64",
       "originalPrice": 86986,
       "salePrice": 28696,
       "discountRate": 67,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NC4DKG1XKDS"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1MLQ9QR8S8"
     },
     {
-      "id": "xbox-9NGKMPB3S10P",
-      "title": "Forza Motorsport and Forza Horizon 5 Premium Add-Ons Bundle",
+      "id": "xbox-9N6DQ0G4CW2V",
+      "title": "ARK Fantastic Tames - Pyromane",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39261.13643991005139950.e849199a-ceb5-4c25-8ed1-91be53eb04f1.70933050-8a65-46bf-af3d-ad254b31e91e",
-      "originalPrice": 130485,
-      "salePrice": 45661,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NGKMPB3S10P"
-    },
-    {
-      "id": "xbox-9PC4RWP34M2D",
-      "title": "Totally Accurate Battle Simulator",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.44329.14176345306313891.79ca8837-5397-4838-85b6-4a8a9720856c.ee70365f-2fde-4714-a069-8c43500ef3bc",
-      "originalPrice": 28985,
-      "salePrice": 10136,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PC4RWP34M2D"
-    },
-    {
-      "id": "xbox-9PJ15D3RDXMV",
-      "title": "Microsoft Flight Simulator (2020) Premium Deluxe 40th Anniversary Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.5176.14225646405929875.ed2b05a2-f9fd-4a33-b808-807366c017bf.ec671c43-7121-4f72-b10a-85e5c4b83540",
-      "originalPrice": 173986,
-      "salePrice": 60886,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJ15D3RDXMV"
-    },
-    {
-      "id": "xbox-9PMQDM08SNK9",
-      "title": "Microsoft Flight Simulator (2020) Standard 40th Anniversary Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.37136.14293123921570736.739af26b-0b56-4d3a-8d57-149d26c2cc05.73830409-618c-48cc-a4fc-4f6fbc18b7f9",
-      "originalPrice": 86986,
-      "salePrice": 30435,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PMQDM08SNK9"
-    },
-    {
-      "id": "xbox-9NH8N0M7CWLN",
-      "title": "Microsoft Flight Simulator (2020) Deluxe 40th Anniversary Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.57274.13630274674230323.ef522ebd-e0ea-449e-b0c8-3271887caa67.2e92ae62-cd3e-458f-a8f8-3927865645e2",
-      "originalPrice": 130485,
-      "salePrice": 45661,
-      "discountRate": 65,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NH8N0M7CWLN"
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4724.14019983201434509.09d92df5-8497-4df0-b76d-4c5911c5fbf8.c7bf1f36-0cc5-47b6-9b16-85c4eef6ea24",
+      "originalPrice": 7236,
+      "salePrice": 2378,
+      "discountRate": 67,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N6DQ0G4CW2V"
     },
     {
       "id": "xbox-9N423C013B1F",
@@ -2051,6 +2051,56 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N423C013B1F"
     },
     {
+      "id": "xbox-9NGKMPB3S10P",
+      "title": "Forza Motorsport and Forza Horizon 5 Premium Add-Ons Bundle",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39261.13643991005139950.e849199a-ceb5-4c25-8ed1-91be53eb04f1.70933050-8a65-46bf-af3d-ad254b31e91e",
+      "originalPrice": 130485,
+      "salePrice": 45661,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NGKMPB3S10P"
+    },
+    {
+      "id": "xbox-9N4W31HSMVVD",
+      "title": "Kingdom Come: Deliverance II",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.21024.13979588110779567.5e6f9542-73ca-4800-a714-e6819fafc7f7.7b53caab-0160-44a9-8960-31c0a5f687f9",
+      "originalPrice": 101485,
+      "salePrice": 35511,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N4W31HSMVVD"
+    },
+    {
+      "id": "xbox-9PMQDM08SNK9",
+      "title": "Microsoft Flight Simulator (2020) Standard 40th Anniversary Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.37136.14293123921570736.739af26b-0b56-4d3a-8d57-149d26c2cc05.73830409-618c-48cc-a4fc-4f6fbc18b7f9",
+      "originalPrice": 86986,
+      "salePrice": 30435,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PMQDM08SNK9"
+    },
+    {
+      "id": "xbox-9PJ15D3RDXMV",
+      "title": "Microsoft Flight Simulator (2020) Premium Deluxe 40th Anniversary Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.5176.14225646405929875.ed2b05a2-f9fd-4a33-b808-807366c017bf.ec671c43-7121-4f72-b10a-85e5c4b83540",
+      "originalPrice": 173986,
+      "salePrice": 60886,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJ15D3RDXMV"
+    },
+    {
+      "id": "xbox-9NH8N0M7CWLN",
+      "title": "Microsoft Flight Simulator (2020) Deluxe 40th Anniversary Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.57274.13630274674230323.ef522ebd-e0ea-449e-b0c8-3271887caa67.2e92ae62-cd3e-458f-a8f8-3927865645e2",
+      "originalPrice": 130485,
+      "salePrice": 45661,
+      "discountRate": 65,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NH8N0M7CWLN"
+    },
+    {
       "id": "xbox-9NKX70BBCDRN",
       "title": "Forza Horizon 5 Standard Edition",
       "platform": "Xbox",
@@ -2059,26 +2109,6 @@ export const consoleDealSnapshot: {
       "salePrice": 34786,
       "discountRate": 60,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NKX70BBCDRN"
-    },
-    {
-      "id": "xbox-9P1HX37NMJLT",
-      "title": "Forza Horizon 5 Deluxe Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.7859.14506879174941978.138d3eab-0b06-443b-a252-c99592521394.33a348aa-892d-49b8-9ef2-6ff06c22cf96",
-      "originalPrice": 115985,
-      "salePrice": 46386,
-      "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1HX37NMJLT"
-    },
-    {
-      "id": "xbox-9PNSZ7GMWCQZ",
-      "title": "Forza Horizon 5: Hot Wheels",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.39564.14337700501983954.bd1bedb1-636e-4cb5-9fb9-6bda5bd998e8.dbc769de-db5a-4dd9-9298-04874b1b40ff",
-      "originalPrice": 28985,
-      "salePrice": 11586,
-      "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PNSZ7GMWCQZ"
     },
     {
       "id": "xbox-9MTLKM2DJMZ2",
@@ -2091,24 +2121,34 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MTLKM2DJMZ2"
     },
     {
-      "id": "xbox-BPQZT43FWD49",
-      "title": "Gang Beasts",
+      "id": "xbox-9P1HX37NMJLT",
+      "title": "Forza Horizon 5 Deluxe Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.35593.68150164172276526.ddc374d7-ef5e-43b9-940a-bbc04440bb33.e0c05607-881c-449f-826b-fec43403598c",
-      "originalPrice": 28985,
-      "salePrice": 11586,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.7859.14506879174941978.138d3eab-0b06-443b-a252-c99592521394.33a348aa-892d-49b8-9ef2-6ff06c22cf96",
+      "originalPrice": 115985,
+      "salePrice": 46386,
       "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BPQZT43FWD49"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1HX37NMJLT"
     },
     {
-      "id": "xbox-BQVQTL3PCH05",
-      "title": "No Man's Sky",
+      "id": "xbox-9MZ0SR207MG8",
+      "title": "Forza Horizon 5 Premium Add-Ons Bundle",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.63540.68818099466568894.c45f3219-f40b-416f-b0ee-34cb9652410f.f4410eab-ad57-480c-8cff-d772b9b255d6",
-      "originalPrice": 86986,
-      "salePrice": 34786,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.44618.13884136572674855.441b2b11-d00a-46b4-b735-7819ef92da81.9276506d-f3c6-402c-8e39-2238a04bc1c7",
+      "originalPrice": 72486,
+      "salePrice": 28985,
       "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BQVQTL3PCH05"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MZ0SR207MG8"
+    },
+    {
+      "id": "xbox-9P7L9H478GGV",
+      "title": "Quake II",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.55631.14105366677060737.2503bfc2-efe7-4772-9a81-c5a231a5057d.d8daf983-c810-4800-982e-84b31ab8946f",
+      "originalPrice": 14486,
+      "salePrice": 5786,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7L9H478GGV"
     },
     {
       "id": "xbox-9PPDC1GHF831",
@@ -2119,16 +2159,6 @@ export const consoleDealSnapshot: {
       "salePrice": 17400,
       "discountRate": 60,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PPDC1GHF831"
-    },
-    {
-      "id": "xbox-9PJTHRNVH62H",
-      "title": "Grounded",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.20293.14280109286674604.0f240f37-6e7f-43b4-bd81-aabc884bc103.16d2c3ac-d4fa-4540-8f7d-4c716d393513",
-      "originalPrice": 57986,
-      "salePrice": 23186,
-      "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJTHRNVH62H"
     },
     {
       "id": "xbox-9P46M5JQ2PTF",
@@ -2161,14 +2191,74 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NSL68D814GC"
     },
     {
-      "id": "xbox-9P7L9H478GGV",
-      "title": "Quake II",
+      "id": "xbox-9P1Z43KRNQD4",
+      "title": "Quake",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.55631.14105366677060737.2503bfc2-efe7-4772-9a81-c5a231a5057d.d8daf983-c810-4800-982e-84b31ab8946f",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.43699.14497943460299347.698189cd-abde-4390-8de0-c7c0eba77ee7.8f2221c4-9de7-4ac8-81f3-dcdd99f73d96",
       "originalPrice": 14486,
       "salePrice": 5786,
       "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7L9H478GGV"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P1Z43KRNQD4"
+    },
+    {
+      "id": "xbox-9NRH78B682L8",
+      "title": "SUPERHOT: MIND CONTROL DELETE",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.10113.14383048766618347.734b0c9a-e030-4976-bf99-73f141752531.ed55d2c8-b4e3-4e01-8582-c8221b2c5955",
+      "originalPrice": 36236,
+      "salePrice": 14486,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NRH78B682L8"
+    },
+    {
+      "id": "xbox-BVDQFLH4SM8T",
+      "title": "All In-game Rewards Unlock",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.8096.71446702627435026.aba0f1b6-9c27-4e6e-88e0-c36768966f7f.ac83918f-5a87-4416-a249-77c9d0ec98dc",
+      "originalPrice": 7236,
+      "salePrice": 2886,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BVDQFLH4SM8T"
+    },
+    {
+      "id": "xbox-9PJTHRNVH62H",
+      "title": "Grounded",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.20293.14280109286674604.0f240f37-6e7f-43b4-bd81-aabc884bc103.16d2c3ac-d4fa-4540-8f7d-4c716d393513",
+      "originalPrice": 57986,
+      "salePrice": 23186,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PJTHRNVH62H"
+    },
+    {
+      "id": "xbox-BQVQTL3PCH05",
+      "title": "No Man's Sky",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.63540.68818099466568894.c45f3219-f40b-416f-b0ee-34cb9652410f.f4410eab-ad57-480c-8cff-d772b9b255d6",
+      "originalPrice": 86986,
+      "salePrice": 34786,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BQVQTL3PCH05"
+    },
+    {
+      "id": "xbox-9N51FH42VQDS",
+      "title": "NINJA GAIDEN 2 Black",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.2339.13976941088581007.e581c7fc-0a79-4f79-9d86-95424f162e3e.0ee2186b-8ff5-43d7-8024-02dbbd850286",
+      "originalPrice": 72486,
+      "salePrice": 28985,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N51FH42VQDS"
+    },
+    {
+      "id": "xbox-BPQZT43FWD49",
+      "title": "Gang Beasts",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.35593.68150164172276526.ddc374d7-ef5e-43b9-940a-bbc04440bb33.e0c05607-881c-449f-826b-fec43403598c",
+      "originalPrice": 28985,
+      "salePrice": 11586,
+      "discountRate": 60,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BPQZT43FWD49"
     },
     {
       "id": "xbox-9NDKFJ6XDX2M",
@@ -2181,16 +2271,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NDKFJ6XDX2M"
     },
     {
-      "id": "xbox-9MZ0SR207MG8",
-      "title": "Forza Horizon 5 Premium Add-Ons Bundle",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.44618.13884136572674855.441b2b11-d00a-46b4-b735-7819ef92da81.9276506d-f3c6-402c-8e39-2238a04bc1c7",
-      "originalPrice": 72486,
-      "salePrice": 28985,
-      "discountRate": 60,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MZ0SR207MG8"
-    },
-    {
       "id": "xbox-9NDVK8QXM19W",
       "title": "Resident Evil Remake Trilogy",
       "platform": "Xbox",
@@ -2201,24 +2281,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NDVK8QXM19W"
     },
     {
-      "id": "xbox-BSR9NLHVF1KL",
-      "title": "DayZ",
+      "id": "xbox-9NW3VT00M7KC",
+      "title": "FPV Simulator",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.23097.69886306496288395.9ec42146-6037-4440-b5c7-3a44e5213cc3.0e09163e-a6c4-40f6-9fe1-24a6b4685c64",
-      "originalPrice": 79736,
-      "salePrice": 35873,
-      "discountRate": 55,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BSR9NLHVF1KL"
-    },
-    {
-      "id": "xbox-9MZDL6L34KF2",
-      "title": "Guilty Gear -Strive-",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.27922.13872214727680763.7401cf68-944c-4d38-9d71-4d4226492658.f804fdb8-d65e-4ab3-970d-8abfdca5118a",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MZDL6L34KF2"
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.41171.14452671749628330.5dd3451b-6920-40b0-9c98-0a25548d06e5.bbad44b5-9491-4a49-89e5-9db637426c8b",
+      "originalPrice": 18111,
+      "salePrice": 8686,
+      "discountRate": 52,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NW3VT00M7KC"
     },
     {
       "id": "xbox-9PL9P3QZMRBM",
@@ -2241,14 +2311,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NCJSXWZTP88"
     },
     {
-      "id": "xbox-9PFRG44XZCFJ",
-      "title": "Fallout 4: Anniversary Edition",
+      "id": "xbox-9N9Q9VJF4D4Q",
+      "title": "The Elder Scrolls V: Skyrim Anniversary Edition (PC) + Fallout 4: Anniversary Edition Bundle",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.61178.14199495301608061.222a9c4b-4b6c-4b60-bd5a-27c78c53c08a.6505cf67-b346-4060-8922-a83dbf9b9d74",
-      "originalPrice": 86986,
-      "salePrice": 43486,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.61506.14406600042616633.edf9fe4e-27ce-4661-9d55-40afb3857b33.229c49da-fa1a-4821-9def-3e4b81edc0af",
+      "originalPrice": 130485,
+      "salePrice": 65236,
       "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PFRG44XZCFJ"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N9Q9VJF4D4Q"
     },
     {
       "id": "xbox-9N1T21QPQ710",
@@ -2271,6 +2341,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NMPDQ2NRX34"
     },
     {
+      "id": "xbox-9N7358JZPX1Z",
+      "title": "NINJA GAIDEN 4 Standard Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.26007.14524843898704391.85a1bf00-ba10-44d9-90b4-d20f9cb73fb6.da3a1785-ad9e-463f-ae57-2ec1f5f94999",
+      "originalPrice": 101485,
+      "salePrice": 50736,
+      "discountRate": 50,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N7358JZPX1Z"
+    },
+    {
       "id": "xbox-9PH9X0760B0T",
       "title": "DOOM: The Dark Ages",
       "platform": "Xbox",
@@ -2281,14 +2361,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PH9X0760B0T"
     },
     {
-      "id": "xbox-BVT51JDPC0NV",
-      "title": "Resident Evil 2 Extra DLC Pack",
+      "id": "xbox-9NQZ2WNZN93L",
+      "title": "Trauma Pack",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.1505.71131667636699533.91d9f74a-75b5-4dc2-883e-33037e242a89.bce179c1-2af8-4538-be0a-67414263241f",
-      "originalPrice": 21736,
-      "salePrice": 10861,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.32692.13764961596302055.cf8dcb72-3b0a-4be1-a585-410a8a783e65.7bcd388e-8111-4298-8ce0-1adaacd2e29a",
+      "originalPrice": 18836,
+      "salePrice": 9411,
       "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/BVT51JDPC0NV"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NQZ2WNZN93L"
+    },
+    {
+      "id": "xbox-9MVVXX20B1N7",
+      "title": "Winters' Expansion",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.41906.13851200358665780.e3f4b715-4d4b-4ae2-9491-1a02dd02bd1f.7f0d51a0-5fbb-438c-996a-d20359375bdb",
+      "originalPrice": 28985,
+      "salePrice": 14486,
+      "discountRate": 50,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MVVXX20B1N7"
     },
     {
       "id": "xbox-9NFHQ2719J83",
@@ -2301,6 +2391,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NFHQ2719J83"
     },
     {
+      "id": "xbox-9PFRG44XZCFJ",
+      "title": "Fallout 4: Anniversary Edition",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.61178.14199495301608061.222a9c4b-4b6c-4b60-bd5a-27c78c53c08a.6505cf67-b346-4060-8922-a83dbf9b9d74",
+      "originalPrice": 86986,
+      "salePrice": 43486,
+      "discountRate": 50,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PFRG44XZCFJ"
+    },
+    {
       "id": "xbox-9MSVPJCHHRPR",
       "title": "Avowed Standard Edition",
       "platform": "Xbox",
@@ -2311,54 +2411,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MSVPJCHHRPR"
     },
     {
-      "id": "xbox-9P0SWLC2F1XJ",
-      "title": "Indiana Jones and the Great Circle™: Digital Premium Edition",
+      "id": "xbox-9MXDNM47CMX9",
+      "title": "Easy Flight Simulator 2",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.12555.14524964047097043.d9c9d5af-d2c8-4c6b-b3b9-a50b9e78a0b1.9a8ba2c9-a88c-4765-9960-0d6789e0bfad",
-      "originalPrice": 144986,
-      "salePrice": 72486,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.53800.13896036722717074.4d21c23c-0c55-43de-910b-d23b69131f8a.582afd76-79ed-47f7-92ec-a0122ed26479",
+      "originalPrice": 23186,
+      "salePrice": 11586,
       "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P0SWLC2F1XJ"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MXDNM47CMX9"
     },
     {
-      "id": "xbox-9N7358JZPX1Z",
-      "title": "NINJA GAIDEN 4 Standard Edition",
+      "id": "xbox-9PLS5H27Z6RM",
+      "title": "Easy Flight Simulator",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.26007.14524843898704391.85a1bf00-ba10-44d9-90b4-d20f9cb73fb6.da3a1785-ad9e-463f-ae57-2ec1f5f94999",
-      "originalPrice": 101485,
-      "salePrice": 50736,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N7358JZPX1Z"
-    },
-    {
-      "id": "xbox-9P7D47DM69PZ",
-      "title": "DayZ Frostline",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.35266.14602275453099280.ddbc1e0c-3535-48cf-9667-1fc24dcdd30e.c3b095bb-a3c4-480f-9f8f-ca80cfe2dc48",
-      "originalPrice": 39136,
-      "salePrice": 19561,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7D47DM69PZ"
-    },
-    {
-      "id": "xbox-9NDF1F263RZ4",
-      "title": "ARC Raiders",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.40178.13550041517005289.7fadc0f3-d2fc-4247-87c6-e0770d2479e6.cd23d778-5a71-4b01-aabc-291325fd514d",
-      "originalPrice": 57986,
-      "salePrice": 28985,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NDF1F263RZ4"
-    },
-    {
-      "id": "xbox-9PNF0PJ21G3F",
-      "title": "Asphalt Legends - Legends Starting Pack",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.17656.14350215746075152.51e0d00f-96f4-49d2-8281-e6e786444ece.1d834df5-4128-4316-8f2f-bee5297405af",
-      "originalPrice": 7236,
-      "salePrice": 3611,
-      "discountRate": 50,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PNF0PJ21G3F"
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.46430.14307595060627074.baf685fb-02f7-48f0-9f0f-5fac33455062.e58609f2-af48-4e23-9678-0ab14aeee137",
+      "originalPrice": 14486,
+      "salePrice": 8396,
+      "discountRate": 42,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PLS5H27Z6RM"
     },
     {
       "id": "xbox-9N6J4RNFPKKL",
@@ -2411,14 +2481,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NNL3VXXX23G"
     },
     {
-      "id": "xbox-9PHFJ0N31NV1",
-      "title": "Slime Rancher 2",
+      "id": "xbox-9P8479BFGDDW",
+      "title": "The Mound: Omen of Cthulhu - Deluxe Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.26469.14232893733292770.8250c76d-8c58-4fda-ab63-37a304804465.0d51f4b0-4929-4e8d-a1e7-f58f6a7b38ad",
-      "originalPrice": 43486,
-      "salePrice": 26085,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.42260.14099316323548148.ea8eddc4-e601-400b-b22e-c096df759142.1caab1bd-bc22-4246-b487-e578f1fd54b7",
+      "originalPrice": 57986,
+      "salePrice": 34786,
       "discountRate": 40,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PHFJ0N31NV1"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P8479BFGDDW"
+    },
+    {
+      "id": "xbox-9NQR437K7PQH",
+      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.54508.13768907753672648.dcd706bb-ce91-4b3f-9525-10b1d4af8423.ad8946cd-a4cb-4ea2-bbf7-a05b1a4f4126",
+      "originalPrice": 72486,
+      "salePrice": 43486,
+      "discountRate": 40,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NQR437K7PQH"
     },
     {
       "id": "xbox-9NR6NJ401NBS",
@@ -2441,34 +2521,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N5PQQQ34BSR"
     },
     {
-      "id": "xbox-9NS86BQ33SPX",
-      "title": "Wobbly Life",
+      "id": "xbox-9P7ZBF3S7PSS",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4650.14372274785244461.706c2fec-9d0d-41b1-843a-98970af758ca.88651a20-dfdb-4372-bf50-18485feb8c30",
-      "originalPrice": 36236,
-      "salePrice": 21736,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.8027.14102836618611203.f0cb3265-be6e-427a-b40b-327076d7be33.13831555-73ee-4557-b782-520585fa222f",
+      "originalPrice": 86986,
+      "salePrice": 52186,
       "discountRate": 40,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NS86BQ33SPX"
-    },
-    {
-      "id": "xbox-9NP1S3ZP1P1H",
-      "title": "Immerse Gamepack Sea of Thieves",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.21595.13727510970949518.43aa62a8-010a-4631-a7c8-53a205613e3d.b2dd8b95-7796-4fad-ba80-ca016e0a28ff",
-      "originalPrice": 28985,
-      "salePrice": 17386,
-      "discountRate": 40,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NP1S3ZP1P1H"
-    },
-    {
-      "id": "xbox-9N8FQ28Z6QX3",
-      "title": "Indiana Jones and the Great Circle",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.394.14050533476382116.9ce9be62-6690-4c40-8e76-7e5af2a256fb.23519966-541f-46af-94a3-68d956e7cf85",
-      "originalPrice": 101485,
-      "salePrice": 60886,
-      "discountRate": 40,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N8FQ28Z6QX3"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P7ZBF3S7PSS"
     },
     {
       "id": "xbox-9N1T1MQ92PVS",
@@ -2489,16 +2549,6 @@ export const consoleDealSnapshot: {
       "salePrice": 18836,
       "discountRate": 35,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NZ9K5Q1WBGJ"
-    },
-    {
-      "id": "xbox-9NS8C5ZNSR7F",
-      "title": "Sea of Thieves: A Pirate's Life Mega Bundle",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.38735.14372511402739004.9f2157fa-87e8-4f6e-98cf-60b05f9be573.236dd0dd-34c7-46b9-82a1-1b1c5c37523a",
-      "originalPrice": 115985,
-      "salePrice": 75386,
-      "discountRate": 35,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NS8C5ZNSR7F"
     },
     {
       "id": "xbox-9NGZ1M3N98P2",
@@ -2529,16 +2579,6 @@ export const consoleDealSnapshot: {
       "salePrice": 48561,
       "discountRate": 33,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MZV840NDMBM"
-    },
-    {
-      "id": "xbox-9N42SSSX2MTG",
-      "title": "Age of Empires II: Definitive Edition",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.55056.13678235101671609.c350aa6a-23e2-407c-94fd-5050e9bedb6f.f8b5d931-11f6-46e3-859f-54981d5b9d1b",
-      "originalPrice": 50736,
-      "salePrice": 33988,
-      "discountRate": 33,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N42SSSX2MTG"
     },
     {
       "id": "xbox-9NWWL1CBWFCG",
@@ -2581,14 +2621,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NFC7H34D632"
     },
     {
-      "id": "xbox-9N77PDNB7CWZ",
-      "title": "Starfield: Shattered Space",
+      "id": "xbox-9NB0115C9WNM",
+      "title": "Cuphead & The Delicious Last Course",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4818.14069770394742460.24ecbf87-d7cc-4aa3-b208-d1bb12cb1681.671f16a7-fee8-49fc-b70c-69f7bdc03feb",
-      "originalPrice": 28985,
-      "salePrice": 20286,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.36678.13527301958862136.ffa8c20b-226b-443c-8d6c-cce51dca9945.7170663c-a4e2-46db-a81b-aa22c30d6d44",
+      "originalPrice": 39136,
+      "salePrice": 27391,
       "discountRate": 30,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N77PDNB7CWZ"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NB0115C9WNM"
+    },
+    {
+      "id": "xbox-9NKV34XDW014",
+      "title": "Palworld",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
+      "originalPrice": 43486,
+      "salePrice": 30435,
+      "discountRate": 30,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NKV34XDW014"
     },
     {
       "id": "xbox-9NBR63PT4FZC",
@@ -2621,6 +2671,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P2T5HJ4BQ90"
     },
     {
+      "id": "xbox-9MWV1MV9LWF4",
+      "title": "My Friendly Neighborhood",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.54533.13832354349125905.43143cd3-426b-4a91-a56a-b6ff2d3a6231.5039abe6-fd55-496d-b92b-1e0eb1b3a966",
+      "originalPrice": 43486,
+      "salePrice": 30435,
+      "discountRate": 30,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MWV1MV9LWF4"
+    },
+    {
       "id": "xbox-9PM196H6RFJB",
       "title": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
       "platform": "Xbox",
@@ -2641,24 +2701,14 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NRVXP44X7C2"
     },
     {
-      "id": "xbox-9NKV34XDW014",
-      "title": "Palworld",
+      "id": "xbox-9PG0T8LFL7LH",
+      "title": "The Elder Scrolls IV: Oblivion Remastered - Deluxe Edition Upgrade",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.58763.13654268679289325.11de7be6-9f28-483c-94f9-43dfd64175dc.b3518f3c-e903-482c-9b18-7bee604b1b02",
-      "originalPrice": 43486,
-      "salePrice": 30435,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.47556.14194863827211296.8ece0823-63c3-48de-9e5e-327bdd6a2f6f.0a337eb5-117f-4845-8414-fbc01b4c93f4",
+      "originalPrice": 14486,
+      "salePrice": 10136,
       "discountRate": 30,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NKV34XDW014"
-    },
-    {
-      "id": "xbox-9N0G326X8PKP",
-      "title": "Asphalt Legends - All-Class Pack",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.13129.13921885019333824.4d75dfc7-9413-472e-b530-158b99a43245.9e254b86-abc1-4293-bbf5-46e9cda306be",
-      "originalPrice": 28985,
-      "salePrice": 20286,
-      "discountRate": 30,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N0G326X8PKP"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PG0T8LFL7LH"
     },
     {
       "id": "xbox-9P2VGCTBMM52",
@@ -2711,16 +2761,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NPQXS734SZW"
     },
     {
-      "id": "xbox-9NB0115C9WNM",
-      "title": "Cuphead & The Delicious Last Course",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.36678.13527301958862136.ffa8c20b-226b-443c-8d6c-cce51dca9945.7170663c-a4e2-46db-a81b-aa22c30d6d44",
-      "originalPrice": 39136,
-      "salePrice": 27391,
-      "discountRate": 30,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NB0115C9WNM"
-    },
-    {
       "id": "xbox-9N431PX143P8",
       "title": "Forza Horizon 6 Standard Edition",
       "platform": "Xbox",
@@ -2751,16 +2791,6 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PPT8K6GQHRZ"
     },
     {
-      "id": "xbox-9MSTD1ZC25D7",
-      "title": "Forza Horizon 6 Welcome Pack",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.55798.13825620581252388.8f486f01-1ba7-4f2c-823e-59ad9fcdc912.ec2f2bae-8d1b-4496-8c06-3d3c50b408b4",
-      "originalPrice": 7236,
-      "salePrice": 5423,
-      "discountRate": 25,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MSTD1ZC25D7"
-    },
-    {
       "id": "xbox-9PK3G146XXVF",
       "title": "Call of Duty®: Modern Warfare® 4 - Vault Edition (Windows)",
       "platform": "Xbox",
@@ -2769,6 +2799,16 @@ export const consoleDealSnapshot: {
       "salePrice": 108735,
       "discountRate": 25,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PK3G146XXVF"
+    },
+    {
+      "id": "xbox-9PGN5F4SR580",
+      "title": "Onimusha: WotS - Deluxe Kit",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.36410.14182245860978539.714030d8-8edf-422f-b739-ff17a6b7d0ea.49b5697d-53b8-4a79-95e9-2db6974d2c16",
+      "originalPrice": 28985,
+      "salePrice": 23186,
+      "discountRate": 20,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PGN5F4SR580"
     },
     {
       "id": "xbox-9P6HVHDP2PGK",
@@ -2781,6 +2821,16 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P6HVHDP2PGK"
     },
     {
+      "id": "xbox-9MVWT39J9R2C",
+      "title": "The Blood of Dawnwalker",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.4722.13850661213403676.bb0ee117-405c-4096-8f09-bc2a21929a0e.49160aec-2c04-4213-a4a8-c12dc5b450b4",
+      "originalPrice": 101485,
+      "salePrice": 81186,
+      "discountRate": 20,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MVWT39J9R2C"
+    },
+    {
       "id": "xbox-9P77PG7DK0W2",
       "title": "Grounded 2 (Game Preview)",
       "platform": "Xbox",
@@ -2791,14 +2841,24 @@ export const consoleDealSnapshot: {
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P77PG7DK0W2"
     },
     {
-      "id": "xbox-9N072VV7MFK7",
-      "title": "The Planet Crafter",
+      "id": "xbox-9P4TTSFQG27V",
+      "title": "Grounded 2: Founder’s Edition",
       "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.6037.13926241205782582.d41e8478-bfd5-4760-8d82-8f74d1584c38.1d690ce8-4d41-4e20-acc0-b66de6aa216e",
-      "originalPrice": 34786,
-      "salePrice": 27826,
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.43862.14586181105537443.ab75d3b5-6fab-43fd-9a75-a0210a5f8233.3781173a-f7fa-4c16-b6c1-53e7d9d5be00",
+      "originalPrice": 57986,
+      "salePrice": 46386,
       "discountRate": 20,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9N072VV7MFK7"
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9P4TTSFQG27V"
+    },
+    {
+      "id": "xbox-9NCBL78CG9N7",
+      "title": "Valheim",
+      "platform": "Xbox",
+      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.18542.13571084888216164.64efec07-99a1-43e6-9f9f-994d4517a3a8.f7b6b5f5-12b9-45ee-94de-f768e09e9fce",
+      "originalPrice": 43486,
+      "salePrice": 34786,
+      "discountRate": 20,
+      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NCBL78CG9N7"
     },
     {
       "id": "xbox-9PBJSK4KX5BX",
@@ -2819,36 +2879,6 @@ export const consoleDealSnapshot: {
       "salePrice": 17386,
       "discountRate": 20,
       "dealUrl": "https://www.xbox.com/en-US/games/store/a/9PK087LNGJC5"
-    },
-    {
-      "id": "xbox-9NCBL78CG9N7",
-      "title": "Valheim",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.18542.13571084888216164.64efec07-99a1-43e6-9f9f-994d4517a3a8.f7b6b5f5-12b9-45ee-94de-f768e09e9fce",
-      "originalPrice": 43486,
-      "salePrice": 34786,
-      "discountRate": 20,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9NCBL78CG9N7"
-    },
-    {
-      "id": "xbox-9MW15L8FRT9P",
-      "title": "Escape the Backrooms",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.43243.13852861338743544.9de827f6-aba1-46d4-b1da-516d3979d4f0.eb55fafa-2a78-43be-9d30-7155aa5d4134",
-      "originalPrice": 18836,
-      "salePrice": 15066,
-      "discountRate": 20,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MW15L8FRT9P"
-    },
-    {
-      "id": "xbox-9MVNCSJ14754",
-      "title": "Mouthwashing",
-      "platform": "Xbox",
-      "thumbnailUrl": "https://store-images.s-microsoft.com/image/apps.53631.13855544626090177.00f10a03-a204-4b92-893c-87ea3db07631.14702d75-4bb9-45eb-ab3e-1aa7bec2490b",
-      "originalPrice": 18836,
-      "salePrice": 15066,
-      "discountRate": 20,
-      "dealUrl": "https://www.xbox.com/en-US/games/store/a/9MVNCSJ14754"
     }
   ]
 }
