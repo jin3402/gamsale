@@ -1,0 +1,27 @@
+<!doctype html>
+<!--
+  앱인토스 콘솔 앱 로고(600×600) 원본. 다시 만들 때:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+    --window-size=600,600 --screenshot=docs/branding/app-logo-600x600.png docs/branding/console-logo.html
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { margin: 0; padding: 0; }
+  html, body { width: 600px; height: 600px; overflow: hidden; background: #ff4d2e; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+  <svg width="600" height="600" viewBox="0 0 600 600">
+    <rect width="600" height="600" fill="#ff4d2e"/>
+    <!-- 가격표: 왼쪽 뾰족한 태그 + 구멍 -->
+    <g transform="rotate(-14 300 300)">
+      <path d="M150 220 L230 150 H470 a28 28 0 0 1 28 28 V422 a28 28 0 0 1 -28 28 H230 L150 380 a24 24 0 0 1 -8 -18 V238 a24 24 0 0 1 8 -18 Z" fill="#ffffff"/>
+      <circle cx="196" cy="300" r="20" fill="#ff4d2e"/>
+      <text x="368" y="352" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="168" fill="#15171c" letter-spacing="-6">%</text>
+    </g>
+  </svg>
+</body>
+</html>
