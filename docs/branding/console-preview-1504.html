@@ -1,0 +1,68 @@
+<!doctype html>
+<!--
+  앱인토스 콘솔 가로 썸네일(1504×741 (콘솔 미리보기)) 원본. 다시 만들 때:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+    --window-size=1504,741 --virtual-time-budget=5000 \
+    --screenshot=docs/branding/app-preview-1504x741.png docs/branding/console-preview-1504.html
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1880px; height: 926px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', sans-serif;
+    background: #15171c; color: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* 오른쪽 주황 블록 */
+  .slab { position: absolute; right: 0; top: 0; width: 760px; height: 828px; background: #ff4d2e; }
+  .slab::before {
+    content: ''; position: absolute; left: -120px; top: 0; width: 240px; height: 828px;
+    background: #ff4d2e; transform: skewX(-10deg);
+  }
+
+  .copy { position: absolute; left: 120px; top: 150px; }
+  .eyebrow { font-size: 34px; font-weight: 700; color: #ff7a5f; letter-spacing: -0.5px; }
+  .title { margin-top: 26px; font-size: 112px; font-weight: 900; line-height: 1.1; letter-spacing: -4.5px; }
+  .title span { color: #ff4d2e; }
+  .stores { margin-top: 54px; font-size: 34px; font-weight: 600; color: #a9afbd; letter-spacing: -0.3px; }
+  .stores b { color: #fff; font-weight: 700; }
+
+  .big {
+    position: absolute; right: 96px; top: 110px; width: 700px; text-align: right;
+    font-family: 'Arial Black', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 900; font-size: 300px; line-height: 0.9; letter-spacing: -16px; color: #15171c;
+  }
+  .price { position: absolute; right: 108px; top: 420px; text-align: right; }
+  .was { font-size: 54px; font-weight: 700; color: rgb(21 23 28 / 55%); text-decoration: line-through; text-decoration-thickness: 5px; }
+  .now { margin-top: 2px; font-size: 104px; font-weight: 900; letter-spacing: -4px; color: #fff; }
+  .badge {
+    position: absolute; right: 108px; top: 650px;
+    display: inline-block; padding: 14px 26px; border-radius: 999px;
+    background: #15171c; color: #fff; font-size: 34px; font-weight: 800; letter-spacing: -0.5px;
+  }
+  .badge i { font-style: normal; color: #3ccf86; margin-right: 8px; }
+html{zoom:0.8}.slab,.slab::before{height:926px!important}.copy{top:199px!important}.big{top:150px!important}.price{top:470px!important}.badge{top:700px!important}
+</style>
+</head>
+<body>
+  <div class="slab"></div>
+
+  <section class="copy">
+    <div class="eyebrow">겜세일</div>
+    <h1 class="title">오늘 세일하는 게임,<br /><span>한 화면에.</span></h1>
+    <p class="stores"><b>Steam</b> · <b>Epic</b> · <b>PlayStation</b> · <b>Xbox</b> 할인을 한 번에</p>
+  </section>
+
+  <div class="big">-75%</div>
+  <div class="price">
+    <div class="was">₩36,000</div>
+    <div class="now">₩9,000</div>
+  </div>
+  <div class="badge"><i>▼</i>역대 최저가</div>
+</body>
+</html>

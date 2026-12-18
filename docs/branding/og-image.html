@@ -1,0 +1,147 @@
+<!doctype html>
+<!--
+  웹사이트 링크 공유 미리보기(og:image) 원본이에요. 1200×630으로 캡처해서 web/public/og-image.png로 써요.
+  다시 만들 때:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
+    --window-size=1200,630 --virtual-time-budget=5000 \
+    --screenshot=web/public/og-image.png docs/branding/og-image.html
+-->
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #15171c;
+    --text-2: #5b6170;
+    --text-3: #8a90a0;
+    --line: #e2e5ea;
+    --accent: #ff4d2e;
+    --accent-soft: #fff0ec;
+    --good: #1a9c5b;
+    --steam: #1b2838;
+    --epic: #313131;
+    --ps: #0070d1;
+    --xbox: #107c10;
+    --switch: #e60012;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(900px 600px at 100% 0%, #ffe3dc 0%, transparent 60%),
+      radial-gradient(700px 500px at 0% 100%, #eef0f3 0%, transparent 60%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .left { position: absolute; left: 80px; top: 76px; width: 560px; }
+  .brand { display: flex; align-items: center; gap: 22px; }
+  .logo { width: 96px; height: 96px; flex: none; filter: drop-shadow(0 10px 24px rgb(255 77 46 / 35%)); }
+  .name { font-size: 104px; font-weight: 900; letter-spacing: -4px; line-height: 1; }
+  .headline { margin-top: 46px; font-size: 44px; font-weight: 800; letter-spacing: -1.5px; line-height: 1.28; }
+  .headline em { font-style: normal; color: var(--accent); }
+  .sub { margin-top: 18px; font-size: 26px; font-weight: 500; color: var(--text-2); letter-spacing: -0.5px; }
+  .platforms { margin-top: 40px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip {
+    padding: 9px 16px; border-radius: 999px; font-size: 19px; font-weight: 700;
+    color: #fff; letter-spacing: -0.2px;
+  }
+  .url {
+    position: absolute; left: 80px; bottom: 44px;
+    font-size: 22px; font-weight: 600; color: var(--text-3); letter-spacing: -0.2px;
+  }
+
+  .cards { position: absolute; right: 64px; top: 64px; width: 440px; }
+  .card {
+    position: relative; display: flex; gap: 18px; align-items: center;
+    padding: 18px; border-radius: 22px; background: var(--surface);
+    box-shadow: 0 1px 2px rgb(16 20 30 / 6%), 0 18px 44px rgb(16 20 30 / 12%);
+    margin-bottom: 18px;
+  }
+  .card:nth-child(1) { transform: translateX(-28px) rotate(-1.5deg); }
+  .card:nth-child(2) { transform: translateX(8px); z-index: 2; }
+  .card:nth-child(3) { transform: translateX(-12px) rotate(1.2deg); }
+  .cover { width: 104px; height: 120px; border-radius: 14px; flex: none; position: relative; overflow: hidden; }
+  .cover::after {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(60px 60px at 70% 30%, rgb(255 255 255 / 35%), transparent 70%);
+  }
+  .info { flex: 1; min-width: 0; }
+  .tag { display: inline-block; font-size: 14px; font-weight: 800; color: #fff; padding: 4px 9px; border-radius: 7px; }
+  .bar { height: 14px; border-radius: 7px; background: #e9ebef; margin-top: 12px; }
+  .bar.short { width: 62%; margin-top: 8px; }
+  .prices { display: flex; align-items: baseline; gap: 10px; margin-top: 14px; }
+  .was { font-size: 18px; color: var(--text-3); text-decoration: line-through; font-weight: 500; }
+  .now { font-size: 26px; font-weight: 900; letter-spacing: -0.6px; }
+  .off {
+    position: absolute; right: 18px; top: 18px;
+    background: var(--accent); color: #fff; font-weight: 900; font-size: 24px;
+    padding: 6px 12px; border-radius: 10px; letter-spacing: -0.5px;
+  }
+  .low {
+    display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;
+    font-size: 15px; font-weight: 800; color: var(--good);
+    background: #e6f6ee; padding: 4px 10px; border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+  <section class="left">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="16" fill="#ff4d2e"/>
+        <path d="M20 22h24a8 8 0 0 1 8 8v4a8 8 0 0 1-8 8h-3l-5 6v-6H20a8 8 0 0 1-8-8v-4a8 8 0 0 1 8-8z" fill="#fff"/>
+        <text x="32" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" fill="#ff4d2e">%</text>
+      </svg>
+      <div class="name">겜세일</div>
+    </div>
+    <h1 class="headline">할인 게임을 한 번에 검색하고<br /><em>역대 최저가</em>까지 비교</h1>
+    <p class="sub">지금 세일 중인 게임, 놓치지 마세요</p>
+    <div class="platforms">
+      <span class="chip" style="background: var(--steam)">Steam</span>
+      <span class="chip" style="background: var(--epic)">Epic</span>
+      <span class="chip" style="background: var(--ps)">PlayStation</span>
+      <span class="chip" style="background: var(--xbox)">Xbox</span>
+      <span class="chip" style="background: var(--switch)">Switch</span>
+    </div>
+  </section>
+  <div class="url">gamsale.vercel.app</div>
+
+  <section class="cards" aria-hidden="true">
+    <div class="card">
+      <div class="cover" style="background: linear-gradient(140deg, #2a475e, #1b2838 60%, #66c0f4)"></div>
+      <div class="info">
+        <span class="tag" style="background: var(--steam)">Steam</span>
+        <div class="bar"></div><div class="bar short"></div>
+        <div class="prices"><span class="was">₩36,000</span><span class="now">₩9,000</span></div>
+      </div>
+      <span class="off">-75%</span>
+    </div>
+    <div class="card">
+      <div class="cover" style="background: linear-gradient(140deg, #0070d1, #003791 60%, #4ea3ff)"></div>
+      <div class="info">
+        <span class="tag" style="background: var(--ps)">PlayStation</span>
+        <div class="bar"></div><div class="bar short"></div>
+        <div class="prices"><span class="was">₩64,800</span><span class="now">₩25,920</span></div>
+        <span class="low">▼ 역대 최저가</span>
+      </div>
+      <span class="off">-60%</span>
+    </div>
+    <div class="card">
+      <div class="cover" style="background: linear-gradient(140deg, #107c10, #0b4f0b 60%, #4fc84f)"></div>
+      <div class="info">
+        <span class="tag" style="background: var(--xbox)">Xbox</span>
+        <div class="bar"></div><div class="bar short"></div>
+        <div class="prices"><span class="was">₩29,000</span><span class="now">₩14,500</span></div>
+      </div>
+      <span class="off">-50%</span>
+    </div>
+  </section>
+</body>
+</html>
